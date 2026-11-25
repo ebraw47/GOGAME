@@ -1,17 +1,16 @@
 import { NextResponse } from 'next/server';
 
-const baseUrl = 'https://khelo786apk.com.pk';
+const baseUrl = 'https://gogame-pk.pk';
 
 const blogSlugs = [
-  'khelo786-app-review-2026',
-  'how-to-download-install-khelo786-apk-pakistan',
-  'create-khelo786-account-and-login',
-  'khelo786-deposit-jazzcash-easypaisa-guide',
-  'khelo786-withdraw-money-guide',
-  'khelo786-welcome-bonus-guide',
-  'is-khelo786-safe-legal-pakistan',
-  'how-to-use-khelo786-app-pakistan-guide',
-  'ways-to-earn-money-with-khelo786-2026',
+  'gogame-app-review-2026',
+  'how-to-download-install-gogame-apk-pakistan',
+  'create-gogame-account-and-login',
+  'gogame-deposit-jazzcash-easypaisa-guide',
+  'gogame-withdraw-money-guide',
+  'gogame-welcome-bonus-guide',
+  'is-gogame-safe-legal-pakistan',
+  'how-to-use-gogame-app-pakistan-guide',
 ];
 
 export async function GET() {
@@ -33,37 +32,86 @@ export async function GET() {
       priority: 1.0,
       images: [
         {
-          loc: '/KHELO786-GAME-HERO-LOGO.webp',
-          title: 'Khelo786 Hero Image',
-          caption: 'Khelo786 gaming platform showcase',
+          loc: '/gogame-hero-logo.webp',
+          title: 'GoGame Logo',
+          caption: 'GoGame gaming APK for Pakistan',
+        },
+        {
+          loc: '/gogame-lobby-v2.webp',
+          title: 'GoGame Lobby',
+          caption: 'GoGame game lobby screen',
         },
       ],
     },
     {
-      url: '/download-khelo786',
+      url: '/download-gogame',
       lastMod: now,
       changeFreq: 'weekly',
       priority: 0.9,
       images: [
         {
-          loc: '/KHELO786-GAME-HERO-LOGO.webp',
-          title: 'Download Khelo786',
-          caption: 'Download Khelo786 APK for Android',
+          loc: '/gogame-register.webp',
+          title: 'GoGame Register',
+          caption: 'Register screen in the GoGame Android app',
+        },
+        {
+          loc: '/gogame-login.webp',
+          title: 'GoGame Login',
+          caption: 'Login screen in the GoGame Android app',
         },
       ],
     },
-    { url: '/deposit-money-in-khelo786', lastMod: now, changeFreq: 'weekly', priority: 0.9 },
-    { url: '/withdraw-money-from-khelo786', lastMod: now, changeFreq: 'weekly', priority: 0.9 },
     {
-      url: '/khelo786-for-pc',
+      url: '/deposit-money-in-gogame',
       lastMod: now,
       changeFreq: 'weekly',
       priority: 0.9,
       images: [
         {
-          loc: '/KHELO786-GAME-HERO-LOGO.webp',
-          title: 'Khelo786 for PC',
-          caption: 'Play Khelo786 on PC using Android Emulator',
+          loc: '/gogame-deposit.webp',
+          title: 'GoGame Deposit',
+          caption: 'Deposit money in GoGame with JazzCash or EasyPaisa',
+        },
+        {
+          loc: '/gogame-deposit-guide-1.webp',
+          title: 'GoGame EasyPaisa Deposit Guide Step 1',
+          caption: 'Copy the receiving account for a GoGame deposit',
+        },
+        {
+          loc: '/gogame-deposit-guide-6.webp',
+          title: 'GoGame EasyPaisa TID Receipt',
+          caption: 'Copy the Transaction ID after EasyPaisa payment',
+        },
+        {
+          loc: '/gogame-deposit-guide-final.webp',
+          title: 'GoGame Deposit Submitted',
+          caption: 'GoGame deposit order submitted successfully',
+        },
+      ],
+    },
+    {
+      url: '/withdraw-money-from-gogame',
+      lastMod: now,
+      changeFreq: 'weekly',
+      priority: 0.9,
+      images: [
+        {
+          loc: '/gogame-withdraw.webp',
+          title: 'GoGame Withdraw',
+          caption: 'Withdraw money from GoGame to JazzCash or EasyPaisa',
+        },
+      ],
+    },
+    {
+      url: '/gogame-for-pc',
+      lastMod: now,
+      changeFreq: 'weekly',
+      priority: 0.9,
+      images: [
+        {
+          loc: '/gogame-hero-logo.webp',
+          title: 'GoGame for PC',
+          caption: 'Play GoGame on PC using an Android emulator',
         },
       ],
     },
@@ -74,9 +122,9 @@ export async function GET() {
       priority: 0.7,
       images: [
         {
-          loc: '/KHELO786-GAME-HERO-LOGO.webp',
-          title: 'About Khelo786',
-          caption: 'Learn about Khelo786 gaming platform',
+          loc: '/gogame-hero-logo.webp',
+          title: 'About GoGame',
+          caption: 'About the GoGame guide site',
         },
       ],
     },
@@ -87,13 +135,25 @@ export async function GET() {
       priority: 0.8,
       images: [
         {
-          loc: '/KHELO786-GAME-HERO-LOGO.webp',
-          title: 'Khelo786 Blog',
-          caption: 'Guides and tutorials for Khelo786',
+          loc: '/feature/og-image.webp',
+          title: 'GoGame Blog',
+          caption: 'Guides and tutorials for GoGame',
         },
       ],
     },
-    { url: '/contact-us', lastMod: now, changeFreq: 'monthly', priority: 0.7 },
+    {
+      url: '/contact-us',
+      lastMod: now,
+      changeFreq: 'monthly',
+      priority: 0.7,
+      images: [
+        {
+          loc: '/gogame-support.webp',
+          title: 'GoGame Support',
+          caption: 'Contact GoGame support',
+        },
+      ],
+    },
     { url: '/privacy', lastMod: now, changeFreq: 'yearly', priority: 0.6 },
     { url: '/disclaimer', lastMod: now, changeFreq: 'yearly', priority: 0.6 },
   ];

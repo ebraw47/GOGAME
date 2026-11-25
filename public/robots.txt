@@ -1,25 +1,24 @@
-# robots.txt for khelo786apk.com.pk
+# robots.txt for gogame-pk.pk
 
 User-agent: *
 Allow: /
 Disallow: /api/
 Disallow: /admin/
 
-Allow: /download-khelo786
-Allow: /deposit-money-in-khelo786
-Allow: /withdraw-money-from-khelo786
-Allow: /khelo786-for-pc
+Allow: /download-gogame
+Allow: /deposit-money-in-gogame
+Allow: /withdraw-money-from-gogame
+Allow: /gogame-for-pc
 Allow: /about-us
 Allow: /blog
-Allow: /blog/khelo786-app-review-2026
-Allow: /blog/how-to-download-install-khelo786-apk-pakistan
-Allow: /blog/create-khelo786-account-and-login
-Allow: /blog/khelo786-deposit-jazzcash-easypaisa-guide
-Allow: /blog/khelo786-withdraw-money-guide
-Allow: /blog/khelo786-welcome-bonus-guide
-Allow: /blog/is-khelo786-safe-legal-pakistan
-Allow: /blog/how-to-use-khelo786-app-pakistan-guide
-Allow: /blog/ways-to-earn-money-with-khelo786-2026
+Allow: /blog/gogame-app-review-2026
+Allow: /blog/how-to-download-install-gogame-apk-pakistan
+Allow: /blog/create-gogame-account-and-login
+Allow: /blog/gogame-deposit-jazzcash-easypaisa-guide
+Allow: /blog/gogame-withdraw-money-guide
+Allow: /blog/gogame-welcome-bonus-guide
+Allow: /blog/is-gogame-safe-legal-pakistan
+Allow: /blog/how-to-use-gogame-app-pakistan-guide
 Allow: /contact-us
 Allow: /privacy
 Allow: /disclaimer
@@ -66,6 +65,6 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://khelo786apk.com.pk/sitemap-index.xml
-Sitemap: https://khelo786apk.com.pk/sitemap.xml
-Sitemap: https://khelo786apk.com.pk/image-sitemap.xml
+Sitemap: https://gogame-pk.pk/sitemap-index.xml
+Sitemap: https://gogame-pk.pk/sitemap.xml
+Sitemap: https://gogame-pk.pk/image-sitemap.xml

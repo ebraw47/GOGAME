@@ -35,7 +35,7 @@ export default function ScreenshotGallery({ shots }: { shots: Shot[] }) {
       <div
         ref={scrollerRef}
         className="screenshot-gallery flex gap-5 overflow-x-auto scroll-smooth snap-x snap-mandatory px-12 md:px-16 py-2 pb-4"
-        aria-label="Khelo786 app screenshots"
+        aria-label="GoGame app screenshots"
       >
         {shots.map((shot) => (
           <figure

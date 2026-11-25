@@ -1,4 +1,4 @@
-import { DOWNLOAD_APP_URL } from '@/lib/constants';
+import { BRAND_NAME, DOWNLOAD_APP_URL } from '@/lib/constants';
 
 type DownloadButtonProps = {
   label?: string;
@@ -28,7 +28,7 @@ export default function DownloadButton({
       href={DOWNLOAD_APP_URL}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Download Khelo786 APK for Android"
+      aria-label={`Download ${BRAND_NAME} APK for Android`}
       className={`download-btn inline-flex w-fit max-w-full items-center justify-center font-bold tracking-wide text-[#0a1f1c] ${sizeClasses[size]} ${className}`}
     >
       <svg

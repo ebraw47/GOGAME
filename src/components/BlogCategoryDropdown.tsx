@@ -7,15 +7,14 @@ const BlogCategoryDropdown = () => {
   const [isOpen, setIsOpen] = useState(false);
   
   const categories = [
-    { name: 'Account & Login', href: '/blog/create-khelo786-account-and-login' },
-    { name: 'Download & Install', href: '/blog/how-to-download-install-khelo786-apk-pakistan' },
-    { name: 'Deposit Guide', href: '/blog/khelo786-deposit-jazzcash-easypaisa-guide' },
-    { name: 'Withdraw Guide', href: '/blog/khelo786-withdraw-money-guide' },
-    { name: 'Bonuses', href: '/blog/khelo786-welcome-bonus-guide' },
-    { name: 'App Review', href: '/blog/khelo786-app-review-2026' },
-    { name: 'Safety', href: '/blog/is-khelo786-safe-legal-pakistan' },
-    { name: 'Beginner Guide', href: '/blog/how-to-use-khelo786-app-pakistan-guide' },
-    { name: 'Earn & Invite', href: '/blog/ways-to-earn-money-with-khelo786-2026' },
+    { name: 'Account & Login', href: '/blog/create-gogame-account-and-login' },
+    { name: 'Download & Install', href: '/blog/how-to-download-install-gogame-apk-pakistan' },
+    { name: 'Deposit Guide', href: '/blog/gogame-deposit-jazzcash-easypaisa-guide' },
+    { name: 'Withdraw Guide', href: '/blog/gogame-withdraw-money-guide' },
+    { name: 'Bonuses', href: '/blog/gogame-welcome-bonus-guide' },
+    { name: 'App Review', href: '/blog/gogame-app-review-2026' },
+    { name: 'Safety', href: '/blog/is-gogame-safe-legal-pakistan' },
+    { name: 'Beginner Guide', href: '/blog/how-to-use-gogame-app-pakistan-guide' },
   ];
 
   return (

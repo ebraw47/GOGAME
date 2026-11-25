@@ -1,250 +1,326 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 
+import BreadcrumbSchema from '@/components/BreadcrumbSchema';
+import { BRAND_NAME, SITE_DOMAIN, SITE_URL, SUPPORT_EMAIL } from '@/lib/constants';
+
+const PAGE_URL = `${SITE_URL}/privacy`;
+const TITLE = `Privacy Policy | ${BRAND_NAME}`;
+const DESCRIPTION = `How ${BRAND_NAME} (${SITE_DOMAIN}) collects, uses and protects your information, including cookies, payments data and your data rights. Services are for adults 18+ only.`;
+
 export const metadata: Metadata = {
-  title: 'Privacy Policy - Khelo786 | Your Privacy Matters',
-  description: 'Read our privacy policy to understand how Khelo786 collects, uses, and protects your personal information. We are committed to your data security.',
-  keywords: ['Khelo786 privacy policy', 'privacy', 'data protection', 'user privacy', 'data security'],
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
+  keywords: ['GoGame privacy policy', 'privacy', 'data protection', 'user privacy', 'cookies'],
   openGraph: {
-    title: 'Privacy Policy - Khelo786',
-    description: 'Learn how Khelo786 protects your personal information and data.',
-    url: 'https://khelo786apk.com.pk/privacy',
-    siteName: 'Khelo786',
+    title: TITLE,
+    description: DESCRIPTION,
+    url: PAGE_URL,
+    siteName: BRAND_NAME,
     type: 'website',
+    images: [{ url: `${SITE_URL}/feature/og-image.webp`, alt: `${BRAND_NAME} privacy policy` }],
   },
-  alternates: {
-    canonical: 'https://khelo786apk.com.pk/privacy',
-  },
+  twitter: { card: 'summary_large_image', title: TITLE, description: DESCRIPTION },
+  alternates: { canonical: PAGE_URL },
+  robots: { index: true, follow: true },
 };
 
+const personalData = [
+  'Mobile phone number (for account registration and OTP)',
+  'Email address (optional, when you contact support)',
+  'Device information (model, operating system, identifiers)',
+  'IP address and approximate location',
+  'JazzCash / EasyPaisa or bank details you provide for transactions',
+  'Transaction history, Transaction IDs (TID) and payment references',
+  'Gameplay activity and account statistics',
+];
+
+const usageData = [
+  'Games and features you use, and time spent',
+  'Deposits and withdrawals made through JazzCash, EasyPaisa or bank',
+  'Bonuses and rewards claimed',
+  'Performance data and crash reports',
+  'Referral and invitation activity',
+  'Pages viewed and downloads clicked on this website',
+];
+
+const uses = [
+  `To provide and maintain the ${BRAND_NAME} service and this website`,
+  'To verify identity, confirm age (18+) and prevent fraud or abuse',
+  'To process deposits and withdrawals and match TIDs to accounts',
+  'To notify you about changes, updates or account activity',
+  'To provide customer support by email or in the app',
+  'To send offers or notices you have agreed to receive',
+  'To monitor fair play and keep the service secure',
+  'To comply with legal obligations in Pakistan',
+];
+
+const security = [
+  'Encrypted connections (SSL/TLS) for data in transit',
+  'Access controls and authentication for systems that hold personal data',
+  'Your JazzCash / EasyPaisa PIN is entered only in the wallet app and is never requested by us',
+  'Monitoring and updates to address security issues',
+];
+
+const rights = [
+  ['Access', 'Request a copy of the personal data we hold about you'],
+  ['Correction', 'Ask us to fix inaccurate or incomplete information'],
+  ['Deletion', 'Request deletion of your account and data, subject to legal limits'],
+  ['Objection', 'Object to certain types of processing'],
+  ['Portability', 'Ask for your data in a structured format where applicable'],
+  ['Withdraw consent', 'Withdraw consent for optional processing at any time'],
+];
+
+function BulletList({ items }: { items: string[] }) {
+  return (
+    <ul className="list-disc pl-6 space-y-2 text-gray-300">
+      {items.map((item) => (
+        <li key={item}>{item}</li>
+      ))}
+    </ul>
+  );
+}
+
 export default function PrivacyPolicyPage() {
+  const schema = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    url: PAGE_URL,
+    name: TITLE,
+    description: DESCRIPTION,
+    publisher: { '@type': 'Organization', name: BRAND_NAME, url: SITE_URL },
+  };
+
   return (
     <div className="min-h-screen bg-primary py-12 px-4">
+      <BreadcrumbSchema
+        items={[
+          { name: 'Home', url: SITE_URL },
+          { name: 'Privacy Policy', url: PAGE_URL },
+        ]}
+      />
       <div className="container mx-auto">
         <div className="max-w-4xl mx-auto">
-          {/* Hero Section */}
           <div className="text-center mb-12">
             <h1 className="text-4xl md:text-5xl font-bold mb-6 text-white">Privacy Policy</h1>
-            <p className="text-lg text-gray-400">Last Updated: January 3, 2026</p>
+            <p className="text-lg text-gray-400">Last Updated: November 26, 2026</p>
           </div>
-          
+
           <div className="bg-secondary rounded-2xl shadow-xl p-8 md:p-12">
-            <div className="prose prose-lg max-w-none">
-              
-              <div className="bg-[#0a1614] border-l-4 border-accent rounded-r-lg p-6 mb-8">
+            <div className="max-w-none">
+              <div className="bg-primary border-l-4 border-accent rounded-r-lg p-6 mb-8">
                 <h2 className="text-2xl font-bold mb-4 text-white">Introduction</h2>
                 <p className="text-gray-300 mb-4">
-                  <Link href="/" className="text-accent hover:underline font-semibold">Khelo786</Link> ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application and website at <a href="https://www.khelo786apk.com.pk" className="text-accent hover:underline" target="_blank" rel="noopener noreferrer">www.khelo786apk.com.pk</a> (collectively, the "Service").
-              </p>
+                  <Link href="/" className="text-accent hover:underline font-semibold">
+                    {BRAND_NAME}
+                  </Link>{' '}
+                  (&quot;we&quot;, &quot;our&quot; or &quot;us&quot;) respects your privacy. This Privacy
+                  Policy explains how we collect, use, disclose and safeguard information when you visit{' '}
+                  <a href={SITE_URL} className="text-accent hover:underline">
+                    {SITE_DOMAIN}
+                  </a>{' '}
+                  or use the {BRAND_NAME} app (together, the &quot;Service&quot;).
+                </p>
                 <p className="text-gray-300">
-                Please read this Privacy Policy carefully. By accessing or using our Service, you acknowledge that you have read, understood, and agree to be bound by all the terms outlined in this Privacy Policy.
-              </p>
+                  Please read this policy carefully. By using the Service you confirm that you have read
+                  and understood it.
+                </p>
               </div>
-              
+
+              <div className="bg-red-900/20 border-l-4 border-red-500 rounded-r-lg p-6 mb-8">
+                <h2 className="text-2xl font-bold mb-3 text-white">Age Restriction (18+)</h2>
+                <p className="text-gray-300 mb-3">
+                  <strong className="text-white">Important:</strong> {BRAND_NAME} is intended only for
+                  adults aged 18 or older. We do not knowingly collect personal information from anyone
+                  under 18.
+                </p>
+                <p className="text-gray-300">
+                  If you are a parent or guardian and believe a minor has provided us with personal
+                  information, contact us at{' '}
+                  <a href={`mailto:${SUPPORT_EMAIL}`} className="text-accent hover:underline">
+                    {SUPPORT_EMAIL}
+                  </a>{' '}
+                  and we will take steps to remove it.
+                </p>
+              </div>
+
               <h2 className="text-3xl font-bold mt-12 mb-6 text-white">Information We Collect</h2>
-              
-              <div className="bg-[#0a1614] rounded-xl p-6 mb-6">
+              <div className="bg-primary rounded-xl p-6 mb-6">
                 <h3 className="text-2xl font-semibold mb-4 text-accent">Personal Data</h3>
                 <p className="text-gray-300 mb-4">
-                When you use our Service, we may collect personally identifiable information, such as:
-              </p>
-                <ul className="list-disc pl-6 space-y-2 text-gray-300">
-                  <li>Mobile phone number (for account registration)</li>
-                  <li>Email address (optional)</li>
-                <li>Device information (model, operating system, unique device identifiers)</li>
-                  <li>IP address and location data</li>
-                  <li>JazzCash/EasyPaisa account details for transactions</li>
-                  <li>Transaction history and payment information</li>
-                  <li>Gameplay data and statistics</li>
-              </ul>
+                  When you use the Service we may collect personally identifiable information such as:
+                </p>
+                <BulletList items={personalData} />
               </div>
-              
-              <div className="bg-[#0a1614] rounded-xl p-6 mb-8">
+              <div className="bg-primary rounded-xl p-6 mb-8">
                 <h3 className="text-2xl font-semibold mb-4 text-accent">Usage Data</h3>
                 <p className="text-gray-300 mb-4">
-                We may also collect information on how the Service is accessed and used ("Usage Data"). This Usage Data may include:
-              </p>
-                <ul className="list-disc pl-6 space-y-2 text-gray-300">
-                  <li>Games played (Teen Patti, Rummy, Dragon vs Tiger, etc.) and time spent</li>
-                  <li>Deposits and withdrawals through JazzCash/EasyPaisa</li>
-                  <li>Bonus and rewards claimed</li>
-                  <li>Features accessed within the app</li>
-                  <li>Performance data and crash reports</li>
-                  <li>Referral activities</li>
-              </ul>
-              </div>
-              
-              <h2 className="text-3xl font-bold mt-12 mb-6 text-white">How We Use Your Information</h2>
-              <div className="bg-[#0a1614] rounded-xl p-6 mb-8">
-                <p className="text-gray-300 mb-4">
-                We use the collected data for various purposes:
-              </p>
-                <ul className="list-disc pl-6 space-y-2 text-gray-300">
-                  <li>To provide and maintain our Khelo786 gaming Service</li>
-                  <li>To verify your identity and prevent fraud</li>
-                  <li>To process deposits and withdrawals through JazzCash and EasyPaisa</li>
-                  <li>To notify you about changes, updates, or new features</li>
-                  <li>To allow you to participate in games and tournaments</li>
-                  <li>To provide customer support via live chat, WhatsApp, or email</li>
-                  <li>To send you daily bonus notifications and promotional offers</li>
-                  <li>To track referral rewards and commission payments</li>
-                  <li>To monitor gameplay for fair play and security</li>
-                  <li>To comply with legal obligations and regulations</li>
-                </ul>
-              </div>
-              
-              <h2 className="text-3xl font-bold mt-12 mb-6 text-white">Payment Information Security</h2>
-              <div className="bg-[#0a1614] rounded-xl p-6 mb-8">
-                <p className="text-gray-300 mb-4">
-                  Your payment security is our top priority. When you use JazzCash or EasyPaisa for deposits and withdrawals:
+                  We may also collect information about how the Service is accessed and used, including:
                 </p>
-                <ul className="list-disc pl-6 space-y-2 text-gray-300">
-                  <li>We use encrypted connections to protect your financial data</li>
-                  <li>Your mobile wallet PIN is never stored on our servers</li>
-                  <li>All transactions are processed through secure payment gateways</li>
-                  <li>We maintain detailed transaction logs for your security and reference</li>
-                  <li>Your account number is encrypted and stored securely</li>
-              </ul>
+                <BulletList items={usageData} />
               </div>
-              
+
+              <h2 className="text-3xl font-bold mt-12 mb-6 text-white">How We Use Your Information</h2>
+              <div className="bg-primary rounded-xl p-6 mb-8">
+                <BulletList items={uses} />
+              </div>
+
+              <h2 className="text-3xl font-bold mt-12 mb-6 text-white">Payment Information</h2>
+              <div className="bg-primary rounded-xl p-6 mb-8">
+                <p className="text-gray-300 mb-4">
+                  When you deposit or withdraw using JazzCash, EasyPaisa or bank transfer, payments are
+                  handled by those providers under their own terms and privacy policies. We keep only the
+                  information needed to credit your account, process withdrawals, resolve disputes and
+                  prevent fraud, such as amounts, times, account references and TIDs.
+                </p>
+                <p className="text-gray-300">
+                  We never ask for your wallet PIN, OTP or password. If someone claiming to be from{' '}
+                  {BRAND_NAME} asks for them, do not respond and report it to {SUPPORT_EMAIL}.
+                </p>
+              </div>
+
               <h2 className="text-3xl font-bold mt-12 mb-6 text-white">Disclosure of Data</h2>
-              
-              <div className="bg-[#0a1614] rounded-xl p-6 mb-6">
+              <div className="bg-primary rounded-xl p-6 mb-6">
                 <h3 className="text-2xl font-semibold mb-4 text-accent">Legal Requirements</h3>
                 <p className="text-gray-300">
-                  We may disclose your Personal Data if required to do so by law or in response to valid requests by public authorities in Pakistan (e.g., a court or a government agency).
-              </p>
-              </div>
-              
-              <div className="bg-[#0a1614] rounded-xl p-6 mb-8">
-                <h3 className="text-2xl font-semibold mb-4 text-accent">Third-Party Services</h3>
-                <p className="text-gray-300 mb-4">
-                  We may share limited data with:
+                  We may disclose personal data if required by law or in response to valid requests from
+                  public authorities in Pakistan, such as a court or government agency.
                 </p>
-                <ul className="list-disc pl-6 space-y-2 text-gray-300">
-                  <li>Payment processors (JazzCash, EasyPaisa) for transaction processing</li>
-                  <li>Analytics services to improve our app performance</li>
-                  <li>Customer support tools to assist you better</li>
-                </ul>
-                <p className="text-gray-300 mt-4">
-                  We ensure all third parties comply with strict data protection standards.
-              </p>
               </div>
-              
+              <div className="bg-primary rounded-xl p-6 mb-8">
+                <h3 className="text-2xl font-semibold mb-4 text-accent">Service Providers</h3>
+                <p className="text-gray-300 mb-4">We may share limited data with:</p>
+                <BulletList
+                  items={[
+                    'Payment providers (JazzCash, EasyPaisa, banks) to process transactions',
+                    'Analytics tools that help us understand and improve performance',
+                    'Support and security tools that help us assist you and prevent abuse',
+                  ]}
+                />
+                <p className="text-gray-300 mt-4">
+                  We do not sell your personal information.
+                </p>
+              </div>
+
               <h2 className="text-3xl font-bold mt-12 mb-6 text-white">Data Security</h2>
-              <div className="bg-[#0a1614] rounded-xl p-6 mb-8">
+              <div className="bg-primary rounded-xl p-6 mb-8">
                 <p className="text-gray-300 mb-4">
-                  The security of your data is important to us. We implement various security measures including:
+                  We use reasonable measures to protect your information, including:
                 </p>
-                <ul className="list-disc pl-6 space-y-2 text-gray-300">
-                  <li>SSL/TLS encryption for data transmission</li>
-                  <li>Secure servers with firewall protection</li>
-                  <li>Regular security audits and updates</li>
-                  <li>Access controls and authentication systems</li>
-                  <li>Data backup and recovery procedures</li>
-                </ul>
+                <BulletList items={security} />
                 <p className="text-gray-300 mt-4">
-                  However, no method of transmission over the Internet or electronic storage is 100% secure. While we strive to protect your Personal Data, we cannot guarantee absolute security.
-              </p>
+                  No method of transmission or storage is 100% secure, so we cannot guarantee absolute
+                  security. Protect your own account by using a strong password and never sharing
+                  credentials.
+                </p>
               </div>
-              
+
               <h2 className="text-3xl font-bold mt-12 mb-6 text-white">Your Data Protection Rights</h2>
-              <div className="bg-[#0a1614] rounded-xl p-6 mb-8">
-                <p className="text-gray-300 mb-4">
-                  You have the following rights regarding your personal data:
-              </p>
+              <div className="bg-primary rounded-xl p-6 mb-8">
+                <p className="text-gray-300 mb-4">Depending on applicable law, you may have the right to:</p>
                 <ul className="list-disc pl-6 space-y-2 text-gray-300">
-                  <li><strong className="text-white">Right to Access:</strong> Request a copy of your personal data</li>
-                  <li><strong className="text-white">Right to Rectification:</strong> Correct inaccurate or incomplete information</li>
-                  <li><strong className="text-white">Right to Erasure:</strong> Request deletion of your account and data</li>
-                  <li><strong className="text-white">Right to Object:</strong> Object to certain data processing activities</li>
-                  <li><strong className="text-white">Right to Data Portability:</strong> Receive your data in a structured format</li>
-                  <li><strong className="text-white">Right to Withdraw Consent:</strong> Withdraw consent for data processing at any time</li>
-              </ul>
-                <p className="text-gray-300 mt-4">
-                  To exercise any of these rights, please contact us at <a href="mailto:support@khelo786apk.com.pk" className="text-accent hover:underline">support@khelo786apk.com.pk</a>
-              </p>
-              </div>
-              
-              <h2 className="text-3xl font-bold mt-12 mb-6 text-white">Age Restriction</h2>
-              <div className="bg-red-900/20 border-l-4 border-red-500 rounded-r-lg p-6 mb-8">
-                <p className="text-gray-300 mb-4">
-                  <strong className="text-white">Important:</strong> Khelo786 is intended only for users who are 18 years of age or older. We do not knowingly collect personally identifiable information from anyone under 18 years of age.
-                </p>
-                <p className="text-gray-300">
-                  If you are a parent or guardian and you are aware that your child has provided us with Personal Data, please contact us immediately. If we become aware that we have collected Personal Data from users under 18 without verification of parental consent, we will take steps to remove that information from our servers.
-              </p>
-              </div>
-              
-              <h2 className="text-3xl font-bold mt-12 mb-6 text-white">Cookies and Tracking</h2>
-              <div className="bg-[#0a1614] rounded-xl p-6 mb-8">
-                <p className="text-gray-300 mb-4">
-                  We use cookies and similar tracking technologies to track activity on our Service and hold certain information. Cookies are files with small amounts of data which may include an anonymous unique identifier.
-                </p>
-                <p className="text-gray-300">
-                  You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent. However, if you do not accept cookies, you may not be able to use some features of our Service.
-                </p>
-              </div>
-              
-              <h2 className="text-3xl font-bold mt-12 mb-6 text-white">Changes to This Privacy Policy</h2>
-              <div className="bg-[#0a1614] rounded-xl p-6 mb-8">
-                <p className="text-gray-300 mb-4">
-                  We may update our Privacy Policy from time to time to reflect changes in our practices or for legal, regulatory, or operational reasons. We will notify you of any material changes by:
-                </p>
-                <ul className="list-disc pl-6 space-y-2 text-gray-300">
-                  <li>Posting the new Privacy Policy on this page</li>
-                  <li>Updating the "Last Updated" date at the top</li>
-                  <li>Sending an in-app notification for significant changes</li>
+                  {rights.map(([title, text]) => (
+                    <li key={title}>
+                      <strong className="text-white">{title}:</strong> {text}
+                    </li>
+                  ))}
                 </ul>
                 <p className="text-gray-300 mt-4">
-                You are advised to review this Privacy Policy periodically for any changes. Changes to this Privacy Policy are effective when they are posted on this page.
-              </p>
+                  To exercise any of these rights, email{' '}
+                  <a href={`mailto:${SUPPORT_EMAIL}`} className="text-accent hover:underline">
+                    {SUPPORT_EMAIL}
+                  </a>
+                  .
+                </p>
               </div>
-              
+
+              <h2 className="text-3xl font-bold mt-12 mb-6 text-white">Cookies and Tracking</h2>
+              <div className="bg-primary rounded-xl p-6 mb-8">
+                <p className="text-gray-300 mb-4">
+                  We use cookies and similar technologies to keep the website working, remember
+                  preferences and understand traffic. Cookies are small files that may include an
+                  anonymous identifier.
+                </p>
+                <p className="text-gray-300">
+                  You can set your browser to refuse cookies or to alert you when one is sent. Some parts of
+                  the Service may not work properly if you do.
+                </p>
+              </div>
+
+              <h2 className="text-3xl font-bold mt-12 mb-6 text-white">External Links</h2>
+              <div className="bg-primary rounded-xl p-6 mb-8">
+                <p className="text-gray-300">
+                  Our website links to the official {BRAND_NAME} app page and other third-party sites. We
+                  are not responsible for the privacy practices of those sites, so please review their
+                  policies. See also our{' '}
+                  <Link href="/disclaimer" className="text-accent hover:underline">
+                    disclaimer
+                  </Link>
+                  .
+                </p>
+              </div>
+
+              <h2 className="text-3xl font-bold mt-12 mb-6 text-white">Changes to This Privacy Policy</h2>
+              <div className="bg-primary rounded-xl p-6 mb-8">
+                <p className="text-gray-300 mb-4">
+                  We may update this policy from time to time for legal, regulatory or operational reasons.
+                  When we do, we will:
+                </p>
+                <BulletList
+                  items={[
+                    'Post the updated policy on this page',
+                    'Update the "Last Updated" date at the top',
+                    'Give additional notice where a change is significant',
+                  ]}
+                />
+                <p className="text-gray-300 mt-4">
+                  Changes are effective when posted. Please review this page periodically.
+                </p>
+              </div>
+
               <h2 className="text-3xl font-bold mt-12 mb-6 text-white">Contact Us</h2>
               <div className="bg-accent/10 border-l-4 border-accent rounded-r-lg p-6 mb-4">
                 <p className="text-gray-300 mb-4">
-                  If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:
-              </p>
+                  Questions or requests about this Privacy Policy or our data practices? Contact us:
+                </p>
                 <ul className="space-y-3 text-gray-300">
-                  <li className="flex items-center">
-                    <svg className="w-5 h-5 text-accent mr-3" fill="currentColor" viewBox="0 0 20 20">
-                      <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
-                      <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
-                    </svg>
+                  <li>
                     <strong className="text-white mr-2">Email:</strong>
-                    <a href="mailto:support@khelo786apk.com.pk" className="text-accent hover:underline">support@khelo786apk.com.pk</a>
+                    <a href={`mailto:${SUPPORT_EMAIL}`} className="text-accent hover:underline">
+                      {SUPPORT_EMAIL}
+                    </a>
                   </li>
-                  <li className="flex items-center">
-                    <svg className="w-5 h-5 text-accent mr-3" fill="currentColor" viewBox="0 0 20 20">
-                      <path fillRule="evenodd" d="M12.586 4.586a2 2 0 112.828 2.828l-3 3a2 2 0 01-2.828 0 1 1 0 00-1.414 1.414 4 4 0 005.656 0l3-3a4 4 0 00-5.656-5.656l-1.5 1.5a1 1 0 101.414 1.414l1.5-1.5zm-5 5a2 2 0 012.828 0 1 1 0 101.414-1.414 4 4 0 00-5.656 0l-3 3a4 4 0 105.656 5.656l1.5-1.5a1 1 0 10-1.414-1.414l-1.5 1.5a2 2 0 11-2.828-2.828l3-3z" clipRule="evenodd"/>
-                    </svg>
+                  <li>
                     <strong className="text-white mr-2">Website:</strong>
-                    <a href="https://www.khelo786apk.com.pk" className="text-accent hover:underline" target="_blank" rel="noopener noreferrer">www.khelo786apk.com.pk</a>
+                    <a href={SITE_URL} className="text-accent hover:underline">
+                      {SITE_DOMAIN}
+                    </a>
                   </li>
-                  <li className="flex items-center">
-                    <svg className="w-5 h-5 text-accent mr-3" fill="currentColor" viewBox="0 0 20 20">
-                      <path d="M2 5a2 2 0 012-2h7a2 2 0 012 2v4a2 2 0 01-2 2H9l-3 3v-3H4a2 2 0 01-2-2V5z"/>
-                      <path d="M15 7v2a4 4 0 01-4 4H9.828l-1.766 1.767c.28.149.599.233.938.233h2l3 3v-3h2a2 2 0 002-2V9a2 2 0 00-2-2h-1z"/>
-                    </svg>
+                  <li>
                     <strong className="text-white mr-2">Support:</strong>
-                    <Link href="/contact-us" className="text-accent hover:underline">Visit Contact Us page</Link>
+                    <Link href="/contact-us" className="text-accent hover:underline">
+                      Visit the Contact Us page
+                    </Link>
                   </li>
-              </ul>
+                </ul>
               </div>
-              
-              <div className="bg-[#0a1614] rounded-xl p-6 mt-8 text-center">
+
+              <div className="bg-primary rounded-xl p-6 mt-8 text-center">
                 <p className="text-gray-400 text-sm mb-4">
-                  By using Khelo786, you consent to this Privacy Policy and agree to its terms.
+                  By using {BRAND_NAME}, you consent to this Privacy Policy. Services are for adults 18+
+                  only.
                 </p>
-                <p className="text-gray-400 text-sm">
-                  © 2026 Khelo786. All rights reserved.
-                </p>
+                <p className="text-gray-400 text-sm">© 2026 {BRAND_NAME}. All rights reserved.</p>
               </div>
             </div>
           </div>
         </div>
       </div>
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }}
+      />
     </div>
   );
-} 
+}

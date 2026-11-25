@@ -1,6 +1,7 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import DownloadButton from '@/components/DownloadButton';
-import { BRAND_NAME, FACEBOOK_URL, SITE_DOMAIN } from '@/lib/constants';
+import { BRAND_NAME, FACEBOOK_URL, FOOTER_LOGO_PATH, SITE_DOMAIN } from '@/lib/constants';
 
 export default function Footer() {
   return (
@@ -8,7 +9,16 @@ export default function Footer() {
       <div className="container mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div>
-            <h3 className="text-xl font-bold text-accent mb-4">{BRAND_NAME}</h3>
+            <Link href="/" className="inline-block mb-4" aria-label={BRAND_NAME}>
+              <Image
+                src={FOOTER_LOGO_PATH}
+                alt={BRAND_NAME}
+                width={160}
+                height={60}
+                className="h-9 w-auto"
+                unoptimized
+              />
+            </Link>
             <p className="text-sm text-gray-300 mb-4">
               {BRAND_NAME} is Pakistan&apos;s real-money gaming APK for casino games, VIP rewards, and
               local JazzCash &amp; EasyPaisa wallets. Play responsibly (18+).
@@ -40,12 +50,12 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/download-khelo786" className="text-gray-300 hover:text-accent transition-colors">
+                <Link href="/download-gogame" className="text-gray-300 hover:text-accent transition-colors">
                   Download
                 </Link>
               </li>
               <li>
-                <Link href="/khelo786-for-pc" className="text-gray-300 hover:text-accent transition-colors">
+                <Link href="/gogame-for-pc" className="text-gray-300 hover:text-accent transition-colors">
                   PC Version
                 </Link>
               </li>
@@ -71,22 +81,22 @@ export default function Footer() {
             <h3 className="text-lg font-semibold mb-4 text-accent">Resources</h3>
             <ul className="space-y-2 text-sm">
               <li>
-                <Link href="/deposit-money-in-khelo786" className="text-gray-300 hover:text-accent transition-colors">
+                <Link href="/deposit-money-in-gogame" className="text-gray-300 hover:text-accent transition-colors">
                   Deposit Guide
                 </Link>
               </li>
               <li>
-                <Link href="/withdraw-money-from-khelo786" className="text-gray-300 hover:text-accent transition-colors">
+                <Link href="/withdraw-money-from-gogame" className="text-gray-300 hover:text-accent transition-colors">
                   Withdraw Guide
                 </Link>
               </li>
               <li>
-                <Link href="/blog/create-khelo786-account-and-login" className="text-gray-300 hover:text-accent transition-colors">
+                <Link href="/blog/create-gogame-account-and-login" className="text-gray-300 hover:text-accent transition-colors">
                   Account & Login
                 </Link>
               </li>
               <li>
-                <Link href="/blog/khelo786-welcome-bonus-guide" className="text-gray-300 hover:text-accent transition-colors">
+                <Link href="/blog/gogame-welcome-bonus-guide" className="text-gray-300 hover:text-accent transition-colors">
                   Bonuses & VIP
                 </Link>
               </li>
@@ -106,12 +116,12 @@ export default function Footer() {
           <div>
             <h3 className="text-lg font-semibold mb-4 text-accent">Download App</h3>
             <p className="text-sm text-gray-300 mb-4">
-              Download {BRAND_NAME} to enjoy casino games, VIP rewards, and real cash play on Android.
+              Get the official {BRAND_NAME} app for Android with JazzCash &amp; EasyPaisa support. Adults 18+ only. Play responsibly.
             </p>
             <div className="flex flex-col gap-3 items-start">
-              <DownloadButton size="sm" label="DOWNLOAD KHELO786" />
+              <DownloadButton size="sm" label="DOWNLOAD GOGAME" />
               <Link
-                href="/download-khelo786"
+                href="/download-gogame"
                 className="inline-flex w-fit items-center justify-center px-4 py-2 rounded-full border border-gray-600 text-sm text-white font-semibold hover:border-accent hover:text-accent transition-colors"
               >
                 Installation Guide

@@ -1,201 +1,227 @@
-import Link from 'next/link';
+import type { Metadata } from 'next';
 import Image from 'next/image';
-import { Metadata } from 'next';
+import Link from 'next/link';
+import BreadcrumbSchema from '@/components/BreadcrumbSchema';
+import { BRAND_NAME, SITE_URL } from '@/lib/constants';
+
+const TITLE = 'GoGame Blog: Guides, Reviews & Payment Help for Pakistan (2026)';
+const DESCRIPTION =
+  'GoGame blog for Pakistan: APK download, account & login, JazzCash/EasyPaisa deposit with TID, withdrawals, welcome bonus, app review, safety and responsible 18+ play.';
 
 export const metadata: Metadata = {
-  title: 'Khelo786 Blog - Guides, Tips, Reviews & Tutorials 2026',
-  description:
-    'Khelo786 blog for Pakistan: app review, APK install, JazzCash & EasyPaisa deposits, withdrawals, bonuses, safety, and responsible 18+ gaming guides.',
+  title: TITLE,
+  description: DESCRIPTION,
   keywords: [
-    'Khelo786 blog',
-    'Khelo786 guide',
-    'Khelo786 review',
-    'Khelo786 tips',
-    'Khelo786 tutorial',
-    'Khelo786 bonuses',
-    'Khelo786 safe',
-    'Khelo786 Pakistan 2026',
+    'GoGame blog',
+    'GoGame guide',
+    'GoGame review',
+    'GoGame deposit guide',
+    'GoGame withdraw guide',
+    'GoGame bonus',
+    'Go Game Pakistan 2026',
   ],
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      'max-image-preview': 'large',
-      'max-snippet': -1,
-    },
+    googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 },
   },
-  alternates: {
-    canonical: 'https://khelo786apk.com.pk/blog',
-  },
+  alternates: { canonical: `${SITE_URL}/blog` },
   openGraph: {
-    title: 'Khelo786 Blog - Guides, Tips & Reviews 2026',
-    description: 'Official Khelo786 guides for download, payments, bonuses, and safe play in Pakistan.',
-    url: 'https://khelo786apk.com.pk/blog',
-    siteName: 'Khelo786',
+    title: TITLE,
+    description: DESCRIPTION,
+    url: `${SITE_URL}/blog`,
+    siteName: BRAND_NAME,
     locale: 'en_US',
     type: 'website',
-    images: [
-      {
-        url: 'https://khelo786apk.com.pk/KHELO786-GAME-HERO-LOGO.webp',
-        width: 1200,
-        height: 630,
-        alt: 'Khelo786 Blog',
-      },
-    ],
+    images: [{ url: `${SITE_URL}/gogame-hero-logo.webp`, width: 1200, height: 630, alt: 'GoGame Blog' }],
   },
+  twitter: { card: 'summary_large_image', title: TITLE, description: DESCRIPTION },
 };
 
 const posts = [
   {
-    slug: 'khelo786-app-review-2026',
-    title: 'Khelo786 App Review 2026',
+    slug: 'gogame-app-review-2026',
+    title: 'GoGame App Review 2026',
     description:
-      'Complete honest review: features, Teen Patti/slots/sports, JazzCash & EasyPaisa, pros, cons, and payout notes.',
-    readTime: '18 min read',
+      'Honest review of features, PKR payments, bonuses, VIP, support, pros and cons for Pakistani Android users.',
+    readTime: '12 min read',
+    img: '/gogame-lobby-v2.webp',
     featured: true,
   },
   {
-    slug: 'how-to-download-install-khelo786-apk-pakistan',
-    title: 'How to Download & Install Khelo786 APK in Pakistan',
-    description: 'Step-by-step Android install: official APK, unknown sources, and troubleshooting.',
-    readTime: '10 min read',
-    featured: false,
-  },
-  {
-    slug: 'create-khelo786-account-and-login',
-    title: 'How to Create a Khelo786 Account and Login',
-    description: 'Register with OTP, set a password, and log in safely on your Pakistani number.',
-    readTime: '5 min read',
-    featured: false,
-  },
-  {
-    slug: 'khelo786-deposit-jazzcash-easypaisa-guide',
-    title: 'Khelo786 Deposit Guide: JazzCash & EasyPaisa',
-    description: 'Add balance with local wallets, fix delayed credits, and avoid common deposit mistakes.',
-    readTime: '8 min read',
-    featured: false,
-  },
-  {
-    slug: 'khelo786-withdraw-money-guide',
-    title: 'Khelo786 Withdraw Money Guide',
-    description: 'Cash out to JazzCash or EasyPaisa and understand why withdrawals sometimes fail.',
+    slug: 'how-to-download-install-gogame-apk-pakistan',
+    title: 'How to Download & Install GoGame APK in Pakistan',
+    description: 'Official link, unknown sources, step-by-step install and fixes for common errors.',
     readTime: '9 min read',
+    img: '/gogame-hero-logo.webp',
     featured: false,
   },
   {
-    slug: 'khelo786-welcome-bonus-guide',
-    title: 'Khelo786 Welcome Bonus & Daily Rewards Guide',
-    description: 'Welcome offers, daily missions, referrals, and wagering rules explained clearly.',
-    readTime: '12 min read',
+    slug: 'create-gogame-account-and-login',
+    title: 'How to Create a GoGame Account and Login',
+    description: 'Register with your +92 number and OTP, set a password and solve login problems.',
+    readTime: '6 min read',
+    img: '/gogame-register.webp',
     featured: false,
   },
   {
-    slug: 'is-khelo786-safe-legal-pakistan',
-    title: 'Is Khelo786 Safe and Legal in Pakistan?',
-    description: 'Official download tips, scam warnings, legal ambiguity, and responsible play.',
-    readTime: '14 min read',
+    slug: 'gogame-deposit-jazzcash-easypaisa-guide',
+    title: 'GoGame Deposit Guide: JazzCash, EasyPaisa & TID',
+    description: 'QR scan, Transaction ID (TID) steps, deposit timing and delayed-credit fixes.',
+    readTime: '10 min read',
+    img: '/gogame-deposit.webp',
     featured: false,
   },
   {
-    slug: 'how-to-use-khelo786-app-pakistan-guide',
-    title: 'How to Use Khelo786 App in Pakistan: Beginner Guide',
-    description: 'End-to-end: download, register, deposit, play, withdraw, and stay in control.',
-    readTime: '15 min read',
+    slug: 'gogame-withdraw-money-guide',
+    title: 'GoGame Withdraw Money Guide',
+    description: 'Cash out to JazzCash, EasyPaisa or bank, plus why withdrawals fail and how to avoid scams.',
+    readTime: '10 min read',
+    img: '/gogame-withdraw.webp',
     featured: false,
   },
   {
-    slug: 'ways-to-earn-money-with-khelo786-2026',
-    title: 'Ways to Earn Money with Khelo786 in 2026',
-    description: 'Gameplay, bonuses, and referrals—realistic expectations for Pakistani players.',
-    readTime: '8 min read',
+    slug: 'gogame-welcome-bonus-guide',
+    title: 'GoGame Welcome Bonus, 7-Day Check-In, VIP & Referral Guide',
+    description: 'First deposit tiers, login streak, VIP, invite rewards and wagering rules explained.',
+    readTime: '11 min read',
+    img: '/gogame-deposit.webp',
+    featured: false,
+  },
+  {
+    slug: 'is-gogame-safe-legal-pakistan',
+    title: 'Is GoGame Safe and Legal in Pakistan?',
+    description: 'Fake app and scam warnings, honest legal context and responsible 18+ play.',
+    readTime: '11 min read',
+    img: '/gogame-support.webp',
+    featured: false,
+  },
+  {
+    slug: 'how-to-use-gogame-app-pakistan-guide',
+    title: 'How to Use GoGame App in Pakistan: Beginner Guide',
+    description: 'End-to-end walkthrough: download, register, deposit, rewards, support and withdraw.',
+    readTime: '13 min read',
+    img: '/gogame-message-center.webp',
     featured: false,
   },
 ] as const;
 
 const quickGuides = [
   {
-    href: '/download-khelo786',
+    href: '/download-gogame',
     title: 'Download APK',
-    text: 'Install the latest Khelo786 build safely on Android.',
-    img: '/KHELO786-GAME-DOWNLOAD-BONUS.webp',
+    text: 'Install the latest GoGame build on Android.',
+    img: '/gogame-hero-logo.webp',
   },
   {
-    href: '/deposit-money-in-khelo786',
+    href: '/deposit-money-in-gogame',
     title: 'Deposit Guide',
-    text: 'Add funds with JazzCash or EasyPaisa step by step.',
-    img: '/khelo786-game-deposit.webp',
+    text: 'Add PKR with JazzCash or EasyPaisa.',
+    img: '/gogame-deposit.webp',
   },
   {
-    href: '/withdraw-money-from-khelo786',
+    href: '/withdraw-money-from-gogame',
     title: 'Withdraw Guide',
-    text: 'Cash out winnings to your local wallet.',
-    img: '/KHELO786-GAME-WITHDRAWL.webp',
+    text: 'Cash out to your own wallet or bank.',
+    img: '/gogame-withdraw.webp',
   },
 ] as const;
 
 export default function Blog() {
   return (
-    <div className="container mx-auto px-4 py-12">
-      <h1 className="text-3xl md:text-4xl font-bold mb-8 text-accent">Khelo786 Blog</h1>
-      <p className="text-gray-300 mb-8 text-lg">
-        Guides, payment help, and responsible gaming tips for Khelo786 players in Pakistan
-      </p>
+    <>
+      <BreadcrumbSchema
+        items={[
+          { name: 'Home', url: SITE_URL },
+          { name: 'Blog', url: `${SITE_URL}/blog` },
+        ]}
+      />
+      <div className="container mx-auto px-4 py-12">
+        <h1 className="text-3xl md:text-4xl font-bold mb-4 text-accent">{BRAND_NAME} Blog</h1>
+        <p className="text-gray-300 mb-4 text-lg max-w-3xl">
+          Guides, payment help and responsible gaming tips for {BRAND_NAME} players in Pakistan: JazzCash,
+          EasyPaisa, bank transfer, PKR and +92 OTP sign-up.
+        </p>
+        <p className="text-sm text-gray-500 mb-10">
+          18+ only. Entertainment purposes. Never share your OTP or PIN, and never pay a &ldquo;release
+          fee&rdquo;. See also our{' '}
+          <Link href="/blog/is-gogame-safe-legal-pakistan" className="text-accent hover:underline">
+            safety and legality guide
+          </Link>
+          .
+        </p>
 
-      <section className="mb-14">
-        <h2 className="text-2xl md:text-3xl font-bold text-white mb-6">Quick Guides</h2>
-        <div className="grid md:grid-cols-3 gap-6">
-          {quickGuides.map((g) => (
-            <Link
-              key={g.href}
-              href={g.href}
-              className="khelo786-guide-card bg-primary rounded-xl overflow-hidden border border-gray-800 hover:border-accent group block"
+        <section className="mb-14">
+          <h2 className="text-2xl md:text-3xl font-bold text-white mb-6">Quick Guides</h2>
+          <div className="grid md:grid-cols-3 gap-6">
+            {quickGuides.map((g) => (
+              <Link
+                key={g.href}
+                href={g.href}
+                className="bg-primary rounded-xl overflow-hidden border border-gray-800 hover:border-accent group block"
+              >
+                <Image
+                  src={g.img}
+                  alt={`${g.title} - ${BRAND_NAME}`}
+                  width={720}
+                  height={1280}
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  className="w-full h-48 object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                />
+                <div className="p-5">
+                  <h3 className="text-xl font-bold text-accent mb-2 group-hover:underline">{g.title}</h3>
+                  <p className="text-gray-300 text-sm">{g.text}</p>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </section>
+
+        <h2 className="text-2xl md:text-3xl font-bold text-white mb-6">Articles</h2>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {posts.map((post) => (
+            <article
+              key={post.slug}
+              className={`bg-secondary rounded-lg overflow-hidden hover:shadow-lg transition-all border-2 flex flex-col ${
+                post.featured ? 'border-[#FFA500]' : 'border-gray-700 hover:border-accent'
+              }`}
             >
-              <Image
-                src={g.img}
-                alt={g.title}
-                width={720}
-                height={1280}
-                sizes="33vw"
-                className="w-full h-48 object-cover object-top transition-transform duration-300 group-hover:scale-105"
-              />
-              <div className="p-5">
-                <h3 className="text-xl font-bold text-accent mb-2 group-hover:underline">{g.title}</h3>
-                <p className="text-gray-300 text-sm">{g.text}</p>
+              <Link href={`/blog/${post.slug}`} aria-label={post.title}>
+                <Image
+                  src={post.img}
+                  alt={post.title}
+                  width={720}
+                  height={1280}
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  className="w-full h-44 object-cover object-top"
+                />
+              </Link>
+              <div className="px-6 py-6 flex flex-col flex-1">
+                {post.featured && (
+                  <div className="inline-block self-start bg-[#FFA500] text-white text-xs font-bold px-3 py-1 rounded-full mb-3">
+                    FEATURED
+                  </div>
+                )}
+                <h3 className="text-xl font-bold mb-3 text-white">{post.title}</h3>
+                <p className="text-gray-300 mb-4 flex-1">{post.description}</p>
+                <div className="flex items-center gap-2 text-sm text-gray-400 mb-4">
+                  <span>November 2026</span>
+                  <span>&bull;</span>
+                  <span>{post.readTime}</span>
+                </div>
+                <Link href={`/blog/${post.slug}`} className="text-accent hover:underline font-semibold">
+                  Read More &rarr;
+                </Link>
               </div>
-            </Link>
+            </article>
           ))}
         </div>
-      </section>
 
-      <h2 className="text-2xl md:text-3xl font-bold text-white mb-6">Articles</h2>
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        {posts.map((post) => (
-          <div
-            key={post.slug}
-            className={`bg-secondary px-8 py-8 rounded-lg hover:shadow-lg transition-all border-2 ${
-              post.featured ? 'border-[#FFA500]' : 'border-gray-700 hover:border-accent'
-            }`}
-          >
-            {post.featured && (
-              <div className="inline-block bg-[#FFA500] text-white text-xs font-bold px-3 py-1 rounded-full mb-3">
-                ⭐ FEATURED
-              </div>
-            )}
-            <h2 className="text-2xl font-bold mb-4 text-white">{post.title}</h2>
-            <p className="text-gray-300 mb-4">{post.description}</p>
-            <div className="flex items-center gap-2 text-sm text-gray-400 mb-4">
-              <span>📅 September 2026</span>
-              <span>•</span>
-              <span>{post.readTime}</span>
-            </div>
-            <Link href={`/blog/${post.slug}`} className="text-accent hover:underline font-semibold">
-              Read More →
-            </Link>
-          </div>
-        ))}
+        <p className="mt-12 text-gray-400">
+          Need help? Visit the <Link href="/contact-us" className="text-accent hover:underline">contact page</Link>{' '}
+          or see <Link href="/gogame-for-pc" className="text-accent hover:underline">GoGame for PC</Link>.
+        </p>
       </div>
-    </div>
+    </>
   );
 }

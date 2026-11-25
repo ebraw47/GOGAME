@@ -1,4 +1,6 @@
-const BASE = "https://khelo786apk.com.pk";
+import { LOGO_PATH, SITE_URL } from "@/lib/constants";
+
+const BASE = SITE_URL;
 
 function safeJsonLd(obj: object): string {
   return JSON.stringify(obj).replace(/</g, "\\u003c");
@@ -27,7 +29,7 @@ export default function HowToSchema({
   steps,
   url,
   totalTime,
-  image = `${BASE}/KHELO786-GAME-HERO-LOGO.webp`,
+  image = `${BASE}${LOGO_PATH}`,
 }: HowToSchemaProps) {
   const howTo = {
     "@context": "https://schema.org",

@@ -21,7 +21,7 @@ export const viewport: Viewport = {
   initialScale: 1,
   maximumScale: 5,
   userScalable: true,
-  themeColor: "#050b0a",
+  themeColor: "#050805",
   viewportFit: "cover",
   interactiveWidget: "resizes-visual",
 };
@@ -29,23 +29,22 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Khelo786 Pakistan Free Download Official APK 2026",
-    template: "%s | Khelo786"
+    default: "GoGame Pakistan Free Download Official APK 2026",
+    template: "%s | GoGame"
   },
-  description: "Khelo786 2026 — Download Khelo786 APK for Android. Casino games, VIP rewards, JazzCash & EasyPaisa deposits and withdrawals in Pakistan.",
+  description: "GoGame 2026 — Download GoGame APK for Android. Slots, cards, VIP & check-in rewards, JazzCash & EasyPaisa deposits and withdrawals in Pakistan.",
   keywords: [
-    "Khelo786",
-    "Khelo786 APK",
-    "Khelo786 download",
-    "Khelo786 Pakistan",
-    "Khelo786 game",
-    "Khelo786 app",
-    "Khelo786 JazzCash",
-    "Khelo786 EasyPaisa",
-    "Khelo786 2026",
-    "khelo786apk.com.pk"
+    "GoGame",
+    "GoGame APK",
+    "GoGame download",
+    "GoGame Pakistan",
+    "Go Game",
+    "GoGame JazzCash",
+    "GoGame EasyPaisa",
+    "GoGame 2026",
+    "gogame-pk.pk"
   ],
-  authors: [{ name: "Khelo786 Team" }],
+  authors: [{ name: "GoGame Team" }],
   creator: BRAND_NAME,
   publisher: BRAND_NAME,
   robots: {
@@ -80,8 +79,8 @@ export const metadata: Metadata = {
     canonical: SITE_URL,
   },
   openGraph: {
-    title: "Khelo786 Pakistan Free Download Official APK 2026",
-    description: "Download Khelo786 APK. Play casino games, claim VIP & attendance rewards, deposit via JazzCash & EasyPaisa.",
+    title: "GoGame Pakistan Free Download Official APK 2026",
+    description: "Download GoGame APK. Play slots & cards, claim check-in rewards, deposit via JazzCash & EasyPaisa.",
     url: SITE_URL,
     siteName: BRAND_NAME,
     locale: "en_US",
@@ -91,27 +90,27 @@ export const metadata: Metadata = {
         url: `${SITE_URL}/feature/og-image.webp`,
         width: 512,
         height: 512,
-        alt: "Khelo786 - Official Gaming APK Pakistan",
+        alt: "GoGame - Official Gaming APK Pakistan",
       },
       {
         url: `${SITE_URL}/feature/og-image-square.webp`,
         width: 512,
         height: 512,
-        alt: "Khelo786 - Official Gaming APK Pakistan",
+        alt: "GoGame - Official Gaming APK Pakistan",
       }
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Khelo786 Pakistan Free Download Official APK 2026",
-    description: "Download Khelo786 APK. Casino games, VIP rewards, JazzCash & EasyPaisa.",
-    creator: "@khelo786",
+    title: "GoGame Pakistan Free Download Official APK 2026",
+    description: "Download GoGame APK. Slots, cards, check-in rewards, JazzCash & EasyPaisa.",
+    creator: "@gogamepk",
     images: [
       {
         url: `${SITE_URL}/feature/twitter-card.webp`,
         width: 512,
         height: 512,
-        alt: "Khelo786 - Official Gaming APK Pakistan",
+        alt: "GoGame - Official Gaming APK Pakistan",
       }
     ],
   },
@@ -132,11 +131,12 @@ export default function RootLayout({
         <meta name="apple-mobile-web-app-status-bar-style" content="black" />
         <meta name="geo.region" content="PK" />
         <meta name="geo.placename" content="Pakistan" />
-        <link rel="icon" href="/favicon.ico?v=2" sizes="any" />
-        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=2" />
-        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=2" />
-        <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" sizes="180x180" />
-        <link rel="shortcut icon" href="/favicon.ico?v=2" />
+        <link rel="icon" href="/favicon.svg?v=7" type="image/svg+xml" />
+        <link rel="icon" href="/favicon.ico?v=7" sizes="any" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=7" />
+        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=7" />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=7" sizes="180x180" />
+        <link rel="shortcut icon" href="/favicon.ico?v=7" />
 
         <link rel="preconnect" href="https://www.googletagmanager.com" crossOrigin="anonymous" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
@@ -171,10 +171,10 @@ export default function RootLayout({
         className={`${poppins.className} antialiased bg-primary text-white min-h-screen flex flex-col`}
         style={{
           backgroundImage:
-            "radial-gradient(circle at 15% 10%, rgba(255, 165, 0, 0.06) 0%, transparent 42%), radial-gradient(circle at 85% 0%, rgba(0, 80, 71, 0.18) 0%, transparent 45%)",
+            "radial-gradient(circle at 15% 10%, rgba(168, 230, 58, 0.07) 0%, transparent 42%), radial-gradient(circle at 85% 0%, rgba(20, 80, 30, 0.18) 0%, transparent 45%)",
           backgroundAttachment: "fixed",
           minHeight: "100vh",
-          backgroundColor: "#050b0a",
+          backgroundColor: "#050805",
         }}
         suppressHydrationWarning
       >
@@ -204,7 +204,7 @@ export default function RootLayout({
                 "width": 512,
                 "height": 512
               },
-              "description": "Khelo786 is Pakistan's real-money gaming APK with casino games, VIP rewards, attendance bonuses, and JazzCash & EasyPaisa deposits and withdrawals.",
+              "description": "GoGame is Pakistan's real-money gaming APK with slots, cards, check-in rewards, VIP tasks, and JazzCash & EasyPaisa deposits and withdrawals.",
               "areaServed": { "@type": "Country", "name": "Pakistan", "alternateName": "PK" },
               "contactPoint": {
                 "@type": "ContactPoint",

@@ -239,7 +239,7 @@ Add these throughout content:
 - card rummy online
 - download card rummy apk
 - card rummy real money
-- Khelo786
+- GoGame
 
 ### Long-Tail Keywords (Lower Competition)
 - how to play card rummy

@@ -1,19 +1,19 @@
 import { NextResponse } from 'next/server';
 
 export async function GET() {
-  const baseUrl = 'https://khelo786apk.com.pk';
+  const baseUrl = 'https://gogame-pk.pk';
 
-  const robotsTxt = `# robots.txt for khelo786apk.com.pk
+  const robotsTxt = `# robots.txt for gogame-pk.pk
 
 User-agent: *
 Allow: /
 Disallow: /api/
 Disallow: /admin/
 
-Allow: /download-khelo786
-Allow: /deposit-money-in-khelo786
-Allow: /withdraw-money-from-khelo786
-Allow: /khelo786-for-pc
+Allow: /download-gogame
+Allow: /deposit-money-in-gogame
+Allow: /withdraw-money-from-gogame
+Allow: /gogame-for-pc
 Allow: /about-us
 Allow: /blog
 Allow: /contact-us

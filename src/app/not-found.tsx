@@ -2,8 +2,8 @@ import Link from 'next/link';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Page Not Found - Khelo786',
-  description: 'The page you are looking for does not exist. Return to Khelo786 homepage.',
+  title: 'Page Not Found - GoGame',
+  description: 'The page you are looking for does not exist. Return to the GoGame homepage.',
   robots: {
     index: false,
     follow: true,

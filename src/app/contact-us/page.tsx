@@ -1,138 +1,208 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import Link from 'next/link';
 
+import BreadcrumbSchema from '@/components/BreadcrumbSchema';
+import { BRAND_NAME, SITE_URL, SUPPORT_EMAIL } from '@/lib/constants';
+
+const PAGE_URL = `${SITE_URL}/contact-us`;
+const TITLE = `Contact ${BRAND_NAME} Support | Help & Questions`;
+const DESCRIPTION = `Contact ${BRAND_NAME} support at ${SUPPORT_EMAIL} for help with deposits, TID issues, withdrawals, login or privacy questions. Adults 18+ only.`;
+
 export const metadata: Metadata = {
-  title: 'Contact Us - Khelo786 | Get Help & Support',
-  description: 'Contact Khelo786 support team for help with the app, content, privacy policy, and more. We are here to assist you.',
-  keywords: 'contact Khelo786, Khelo786 support, Khelo786 email, customer support, help Khelo786',
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
+  keywords: [
+    'contact GoGame',
+    'GoGame support',
+    'GoGame email',
+    'GoGame help',
+    'GoGame deposit support',
+    'GoGame withdrawal support',
+  ],
   openGraph: {
-    title: 'Contact Us - Khelo786',
-    description: 'Get in touch with Khelo786 support team for any queries or assistance.',
-    url: 'https://khelo786apk.com.pk/contact-us',
-    siteName: 'Khelo786',
+    title: TITLE,
+    description: DESCRIPTION,
+    url: PAGE_URL,
+    siteName: BRAND_NAME,
     type: 'website',
+    images: [{ url: `${SITE_URL}/gogame-support.webp`, alt: `${BRAND_NAME} support` }],
   },
   twitter: {
-    card: 'summary',
-    title: 'Contact Us - Khelo786',
-    description: 'Get in touch with Khelo786 support team for any queries or assistance.',
+    card: 'summary_large_image',
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [`${SITE_URL}/gogame-support.webp`],
   },
-  alternates: {
-    canonical: 'https://khelo786apk.com.pk/contact-us',
-  },
-  robots: {
-    index: true,
-    follow: true,
-  }
+  alternates: { canonical: PAGE_URL },
+  robots: { index: true, follow: true },
 };
 
+const helpLinks = [
+  {
+    title: 'Deposit Help',
+    text: 'QR scan, TID and delayed credit tips.',
+    href: '/deposit-money-in-gogame',
+    cta: 'Deposit Guide',
+  },
+  {
+    title: 'Withdraw Help',
+    text: 'Requirements, delays and scam warnings.',
+    href: '/withdraw-money-from-gogame',
+    cta: 'Withdraw Guide',
+  },
+  {
+    title: 'Privacy Policy',
+    text: 'How we handle your information.',
+    href: '/privacy',
+    cta: 'Read Policy',
+  },
+];
+
+const includeList = [
+  'Your registered +92 mobile number (never your password, PIN or OTP)',
+  'A short description of the problem',
+  'For payments: amount, date and time, method and the Transaction ID (TID)',
+  'A screenshot of the receipt or error message',
+];
+
 export default function Contact() {
+  const schema = {
+    '@context': 'https://schema.org',
+    '@type': 'ContactPage',
+    url: PAGE_URL,
+    name: TITLE,
+    mainEntity: {
+      '@type': 'Organization',
+      name: BRAND_NAME,
+      url: SITE_URL,
+      contactPoint: {
+        '@type': 'ContactPoint',
+        email: SUPPORT_EMAIL,
+        contactType: 'Customer Support',
+        areaServed: 'PK',
+        availableLanguage: ['English', 'Urdu'],
+      },
+    },
+  };
+
   return (
     <div className="min-h-screen bg-primary py-12 px-4">
+      <BreadcrumbSchema
+        items={[
+          { name: 'Home', url: SITE_URL },
+          { name: 'Contact Us', url: PAGE_URL },
+        ]}
+      />
       <div className="container mx-auto">
         <div className="max-w-4xl mx-auto">
-          {/* Hero Section */}
           <div className="text-center mb-12">
             <h1 className="text-4xl md:text-5xl font-bold mb-6 text-white">Contact Us</h1>
-            <p className="text-lg text-gray-400">We're here to help you!</p>
+            <p className="text-lg text-gray-400">We&apos;re here to help.</p>
           </div>
-          
-          {/* Main Content */}
-          <div className="bg-secondary rounded-2xl shadow-xl p-8 md:p-12 mb-8">
-            <div className="prose prose-lg max-w-none">
-              <p className="text-lg text-gray-300 leading-relaxed mb-8">
-                Welcome to the Contact Us page of this site. Here, we will share the source to contact us. Feel free to contact us if you are facing any problems regarding our site, such as <Link href="/" className="text-accent hover:underline font-semibold">Khelo786</Link> APP related content or <Link href="/about-us" className="text-accent hover:text-accent font-semibold">About us</Link>, <Link href="/privacy" className="text-accent hover:text-accent font-semibold">privacy policy</Link>, etc.
-              </p>
 
-              {/* Email Contact Section */}
-              <div className="bg-secondary rounded-xl p-8 border-2 border-orange-200">
+          <div className="bg-secondary rounded-2xl shadow-xl p-8 md:p-12 mb-8">
+            <p className="text-lg text-gray-300 leading-relaxed mb-8">
+              Have a question about{' '}
+              <Link href="/" className="text-accent hover:underline font-semibold">
+                {BRAND_NAME}
+              </Link>
+              , our guides, the{' '}
+              <Link href="/privacy" className="text-accent hover:underline font-semibold">
+                privacy policy
+              </Link>{' '}
+              or{' '}
+              <Link href="/about-us" className="text-accent hover:underline font-semibold">
+                this site
+              </Link>
+              ? Send us an email and we will get back to you as soon as we can.
+            </p>
+
+            <div className="grid md:grid-cols-3 gap-6 items-center">
+              <div className="relative w-40 h-72 mx-auto rounded-xl overflow-hidden border border-gray-700">
+                <Image
+                  src="/gogame-support.webp"
+                  alt={`${BRAND_NAME} support screen`}
+                  fill
+                  sizes="160px"
+                  className="object-cover object-top"
+                />
+              </div>
+              <div className="md:col-span-2 bg-primary rounded-xl p-8 border-2 border-accent/50">
                 <div className="flex items-center justify-center mb-4">
-                  <svg className="w-16 h-16 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                  <svg
+                    className="w-14 h-14 text-accent"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth="2"
+                      d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                    />
                   </svg>
                 </div>
-                <h2 className="text-2xl md:text-3xl font-bold text-center mb-4 text-white">Email Us</h2>
-                <p className="text-center mb-4 text-gray-400">Send us your questions or concerns via email</p>
+                <h2 className="text-2xl md:text-3xl font-bold text-center mb-3 text-white">Email Us</h2>
+                <p className="text-center mb-5 text-gray-400">
+                  Send your question or issue to our support team.
+                </p>
                 <div className="text-center">
-                  <a 
-                    href="mailto:support@khelo786apk.com.pk" 
-                    className="inline-flex items-center justify-center bg-accent hover:bg-accent/90 text-primary font-bold py-4 px-8 rounded-full text-lg transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
+                  <a
+                    href={`mailto:${SUPPORT_EMAIL}`}
+                    className="inline-flex items-center justify-center bg-accent hover:bg-accent/90 text-primary font-bold py-3 px-6 rounded-full text-base md:text-lg transition-all duration-300 shadow-lg hover:shadow-xl break-all"
                   >
-                    <svg className="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
-                    </svg>
-                    support@khelo786apk.com.pk
+                    {SUPPORT_EMAIL}
                   </a>
                 </div>
               </div>
             </div>
           </div>
 
-          {/* Additional Help Section */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="bg-secondary rounded-xl shadow-lg p-6 text-center hover:shadow-2xl transition-shadow duration-300">
-              <div className="bg-[#0a1614] rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
-                <svg className="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
-                </svg>
-              </div>
-              <h3 className="text-xl font-bold mb-2 text-white">App Information</h3>
-              <p className="text-gray-400 mb-4">Need help with the Khelo786 app?</p>
-              <Link href="/" className="text-accent hover:text-accent font-semibold">
-                Learn More →
-              </Link>
-            </div>
-
-            <div className="bg-secondary rounded-xl shadow-lg p-6 text-center hover:shadow-2xl transition-shadow duration-300">
-              <div className="bg-[#0a1614] rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
-                <svg className="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
-                </svg>
-              </div>
-              <h3 className="text-xl font-bold mb-2 text-white">Privacy Policy</h3>
-              <p className="text-gray-400 mb-4">Read our privacy policy</p>
-              <Link href="/privacy" className="text-accent hover:text-accent font-semibold">
-                Read Policy →
-              </Link>
-            </div>
-
-            <div className="bg-secondary rounded-xl shadow-lg p-6 text-center hover:shadow-2xl transition-shadow duration-300">
-              <div className="bg-[#0a1614] rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
-                <svg className="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-                </svg>
-              </div>
-              <h3 className="text-xl font-bold mb-2 text-white">About Us</h3>
-              <p className="text-gray-400 mb-4">Learn more about our platform</p>
-              <Link href="/about-us" className="text-accent hover:text-accent font-semibold">
-                About Us →
-              </Link>
+          <div className="bg-secondary rounded-2xl shadow-xl p-8 mb-8">
+            <h2 className="text-2xl font-bold text-white mb-4">What to include in your email</h2>
+            <ul className="list-disc pl-6 space-y-2 text-gray-300">
+              {includeList.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+            <div className="bg-red-900/20 border-l-4 border-red-500 rounded-r-lg p-4 mt-6">
+              <p className="text-gray-300 text-sm leading-relaxed">
+                <strong className="text-white">Beware of impostors:</strong> we will never ask for your
+                PIN, OTP or password, and we will never ask you to pay a &quot;release fee&quot; to a
+                private number. Our only official support email is {SUPPORT_EMAIL}.
+              </p>
             </div>
           </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+            {helpLinks.map((item) => (
+              <div
+                key={item.title}
+                className="bg-secondary rounded-xl shadow-lg p-6 text-center border border-gray-800 hover:border-accent transition-colors"
+              >
+                <h3 className="text-xl font-bold mb-2 text-white">{item.title}</h3>
+                <p className="text-gray-400 mb-4">{item.text}</p>
+                <Link href={item.href} className="text-accent hover:underline font-semibold">
+                  {item.cta} →
+                </Link>
+              </div>
+            ))}
+          </div>
+
+          <p className="text-center text-gray-500 text-sm">
+            {BRAND_NAME} is for adults aged 18+. If gaming is affecting your life, please take a break and
+            seek support.
+          </p>
         </div>
       </div>
 
-      {/* Structured Data */}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "ContactPage",
-            "mainEntity": {
-              "@type": "Organization",
-              "name": "Khelo786",
-              "url": "https://khelo786apk.com.pk",
-              "contactPoint": {
-                "@type": "ContactPoint",
-                "email": "support@khelo786apk.com.pk",
-                "contactType": "Customer Support",
-                "availableLanguage": ["English", "Urdu"]
-              }
-            }
-          })
-        }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }}
       />
     </div>
   );
-} 
+}

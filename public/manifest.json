@@ -1,11 +1,11 @@
 {
-  "name": "Khelo786",
-  "short_name": "Khelo786",
-  "description": "Pakistan's Khelo786 gaming APK. Casino games, VIP rewards — JazzCash & EasyPaisa.",
+  "name": "GoGame",
+  "short_name": "GoGame",
+  "description": "GoGame guide for Pakistan. Official download, JazzCash & EasyPaisa deposits and withdrawals. 18+ only.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#050b0a",
-  "theme_color": "#050b0a",
+  "background_color": "#050805",
+  "theme_color": "#050805",
   "icons": [
     {
       "src": "/favicon.ico",
@@ -25,7 +25,7 @@
       "purpose": "any maskable"
     },
     {
-      "src": "/khelo786-game-logo-hero.webp",
+      "src": "/gogame-hero-logo.webp",
       "sizes": "512x512",
       "type": "image/webp",
       "purpose": "any"

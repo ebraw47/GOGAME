@@ -1,42 +1,44 @@
 'use client';
 
-import Link from 'next/link';
 import Image from 'next/image';
+import Link from 'next/link';
 import MobileNavigation from './MobileNavigation';
-import { BRAND_NAME, HEADER_LOGO_PATH } from '@/lib/constants';
+import { BRAND_NAME, HEADER_LOGO_PATH, SITE_DOMAIN } from '@/lib/constants';
 
 export default function Header() {
   return (
     <header className="bg-primary py-3 px-4 md:px-8 sticky top-0 z-30 border-b border-gray-800">
       <div className="container mx-auto flex justify-between items-center">
-        <Link href="/" className="flex items-center">
-          <div className="relative h-9 w-[140px] md:h-10 md:w-[160px] mr-1">
-            <Image
-              src={HEADER_LOGO_PATH}
-              alt={`${BRAND_NAME} Logo`}
-              width={160}
-              height={40}
-              className="object-contain object-left w-full h-full"
-              priority={true}
-              fetchPriority="high"
-            />
-          </div>
+        <Link
+          href="/"
+          className="shrink-0 flex items-center"
+          aria-label={`${BRAND_NAME} — ${SITE_DOMAIN}`}
+        >
+          <Image
+            src={HEADER_LOGO_PATH}
+            alt={BRAND_NAME}
+            width={190}
+            height={73}
+            className="h-8 md:h-10 w-auto"
+            priority
+            unoptimized
+          />
         </Link>
 
         <nav className="hidden md:flex space-x-8">
           <Link href="/" className="text-white hover:text-accent font-medium transition-colors">
             Home
           </Link>
-          <Link href="/download-khelo786" className="text-white hover:text-accent font-medium transition-colors">
+          <Link href="/download-gogame" className="text-white hover:text-accent font-medium transition-colors">
             Download
           </Link>
-          <Link href="/deposit-money-in-khelo786" className="text-white hover:text-accent font-medium transition-colors">
+          <Link href="/deposit-money-in-gogame" className="text-white hover:text-accent font-medium transition-colors">
             Deposit
           </Link>
-          <Link href="/withdraw-money-from-khelo786" className="text-white hover:text-accent font-medium transition-colors">
+          <Link href="/withdraw-money-from-gogame" className="text-white hover:text-accent font-medium transition-colors">
             Withdraw
           </Link>
-          <Link href="/khelo786-for-pc" className="text-white hover:text-accent font-medium transition-colors">
+          <Link href="/gogame-for-pc" className="text-white hover:text-accent font-medium transition-colors">
             PC Version
           </Link>
           <Link href="/about-us" className="text-white hover:text-accent font-medium transition-colors">

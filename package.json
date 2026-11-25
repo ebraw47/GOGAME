@@ -1,7 +1,7 @@
 {
-  "name": "khelo786",
+  "name": "gogame",
   "version": "1.0.0",
-  "description": "Khelo786 - Official Pakistan APK Guide | Download, Deposit, Withdraw & Rewards",
+  "description": "GoGame Pakistan — Official APK Guide | Download, Deposit, Withdraw & Rewards",
   "private": true,
   "scripts": {
     "dev": "next dev",

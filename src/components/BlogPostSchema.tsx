@@ -1,4 +1,6 @@
-const BASE = "https://khelo786apk.com.pk";
+import { BRAND_NAME, LOGO_PATH, SITE_URL } from "@/lib/constants";
+
+const BASE = SITE_URL;
 
 function safeJsonLd(obj: object): string {
   return JSON.stringify(obj).replace(/</g, "\\u003c");
@@ -11,7 +13,10 @@ type BlogPostSchemaProps = {
   datePublished: string;
   dateModified?: string;
   image?: string;
+  /** Emit only the BreadcrumbList (no Article). */
   breadcrumbOnly?: boolean;
+  /** Emit only the Article (use when <BreadcrumbSchema /> is rendered separately). */
+  omitBreadcrumb?: boolean;
 };
 
 export default function BlogPostSchema({
@@ -20,8 +25,9 @@ export default function BlogPostSchema({
   slug,
   datePublished,
   dateModified,
-  image = `${BASE}/KHELO786-GAME-HERO-LOGO.webp`,
+  image = `${BASE}${LOGO_PATH}`,
   breadcrumbOnly = false,
+  omitBreadcrumb = false,
 }: BlogPostSchemaProps) {
   const url = `${BASE}/blog/${slug}`;
   const breadcrumb = {
@@ -39,11 +45,11 @@ export default function BlogPostSchema({
     headline: title,
     description,
     image,
-    author: { "@type": "Organization", name: "Khelo786", url: BASE },
+    author: { "@type": "Organization", name: BRAND_NAME, url: BASE },
     publisher: {
       "@type": "Organization",
-      name: "Khelo786",
-      logo: { "@type": "ImageObject", url: `${BASE}/KHELO786-GAME-HERO-LOGO.webp` },
+      name: BRAND_NAME,
+      logo: { "@type": "ImageObject", url: `${BASE}${LOGO_PATH}` },
     },
     datePublished,
     dateModified: dateModified || datePublished,
@@ -52,10 +58,12 @@ export default function BlogPostSchema({
   };
   return (
     <div suppressHydrationWarning style={{ display: "contents" }}>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: safeJsonLd(breadcrumb) }}
-      />
+      {!omitBreadcrumb && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: safeJsonLd(breadcrumb) }}
+        />
+      )}
       {!breadcrumbOnly && (
         <script
           type="application/ld+json"

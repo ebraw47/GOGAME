@@ -9,6 +9,7 @@ import {
   APP_SIZE,
   APP_VERSION,
   BRAND_NAME,
+  HOME_LOGO_PATH,
   LOGO_PATH,
   SITE_DOMAIN,
   SITE_URL,
@@ -16,26 +17,28 @@ import {
 } from '@/lib/constants';
 
 export const metadata: Metadata = {
-  title: 'Khelo786 Pakistan Free Download Official APK 2026',
+  title: {
+    absolute: 'GoGame Pakistan Free Download Official APK 2026',
+  },
   description:
-    'Download Khelo786 APK for Pakistan. Casino games, VIP & attendance rewards, JazzCash & EasyPaisa deposits and withdrawals. Official guide 2026.',
+    'Download GoGame APK for Pakistan. Slots, cards, crash & sports, 7-day check-in rewards, JazzCash & EasyPaisa deposits and withdrawals. Official guide on gogame-pk.pk.',
   keywords: [
-    'Khelo786',
-    'Khelo786 APK',
-    'Khelo786 download',
-    'Khelo786 Pakistan',
-    'Khelo786 game',
-    'Khelo786 login',
-    'Khelo786 JazzCash',
-    'Khelo786 EasyPaisa',
-    'khelo786apk.com.pk',
-    'Khelo786 2026',
+    'GoGame',
+    'GoGame APK',
+    'GoGame download',
+    'Go Game Pakistan',
+    'GoGame JazzCash',
+    'GoGame EasyPaisa',
+    'GoGame login',
+    'GoGame bonus',
+    'gogame-pk.pk',
+    'GoGame 2026',
   ],
   alternates: { canonical: SITE_URL },
   openGraph: {
-    title: 'Khelo786 Pakistan Free Download Official APK 2026',
+    title: 'GoGame Pakistan Free Download Official APK 2026',
     description:
-      "Pakistan's Khelo786 gaming APK — casino games, VIP rewards, JazzCash & EasyPaisa.",
+      "Pakistan's GoGame gaming APK — slots, cards, VIP & check-in rewards, JazzCash & EasyPaisa.",
     url: SITE_URL,
     siteName: BRAND_NAME,
     locale: 'en_US',
@@ -45,102 +48,108 @@ export const metadata: Metadata = {
         url: `${SITE_URL}/feature/og-image.webp`,
         width: 512,
         height: 512,
-        alt: 'Khelo786 - Official Gaming APK Pakistan',
+        alt: 'GoGame - Official Gaming APK Pakistan',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Khelo786 Pakistan Free Download Official APK 2026',
-    description: 'Download Khelo786 APK — casino games, VIP rewards, JazzCash & EasyPaisa.',
+    title: 'GoGame Pakistan Free Download Official APK 2026',
+    description: 'Download GoGame APK — casino games, check-in rewards, JazzCash & EasyPaisa.',
     images: [`${SITE_URL}/feature/og-image.webp`],
   },
 };
 
 const appInfo = [
-  { label: 'App Name', value: 'Khelo786' },
-  { label: 'Category', value: 'Casino, Cards, Slots, Sports' },
+  { label: 'App Name', value: 'GoGame' },
+  { label: 'Category', value: 'Slots, Cards, Crash, Sports' },
   { label: 'Size', value: APP_SIZE },
   { label: 'Latest Version', value: APP_VERSION },
   { label: 'Required OS', value: APP_OS },
   { label: 'Update', value: '2026' },
-  { label: 'Downloads', value: '700K+' },
   { label: 'Language', value: 'English, Urdu' },
-  { label: 'Payments', value: 'JazzCash, EasyPaisa' },
+  { label: 'Payments', value: 'JazzCash, EasyPaisa, Bank' },
   { label: 'Price', value: 'Free' },
 ];
 
 const screenshots = [
-  { src: '/khelo786-game-register.webp', alt: 'Khelo786 register screen', title: 'Register' },
-  { src: '/KHELO786-GAME-LOGIN.webp', alt: 'Khelo786 login screen', title: 'Login' },
-  { src: '/khelo786-game-deposit.webp', alt: 'Khelo786 deposit JazzCash EasyPaisa', title: 'Deposit' },
-  { src: '/KHELO786-GAME-FIRST-DEPOSIT-BONUS.webp', alt: 'Khelo786 first deposit bonus', title: 'First Deposit Bonus' },
-  { src: '/KHELO786-GAME-AVAILABLE-BONUS.webp', alt: 'Khelo786 available bonuses', title: 'Bonuses' },
-  { src: '/KHELO786-GAME-VIP.webp', alt: 'Khelo786 VIP rewards', title: 'VIP' },
-  { src: '/KHELO786-GAME-ATTENDENCE-REWARDS.webp', alt: 'Khelo786 attendance rewards', title: 'Attendance' },
-  { src: '/KHELO786-GAME-WITHDRAWL.webp', alt: 'Khelo786 withdraw wallet', title: 'Withdraw' },
-  { src: '/KHELO786-GAME-INVITATION-CHALLANGE.webp', alt: 'Khelo786 invitation challenge', title: 'Invite Friends' },
-  { src: '/KHELO786-GAME-REBATE.webp', alt: 'Khelo786 rebate rewards', title: 'Rebate' },
+  { src: '/gogame-lobby-v2.webp', alt: 'GoGame home lobby with games', title: 'Lobby' },
+  { src: '/gogame-deposit.webp', alt: 'GoGame deposit JazzCash EasyPaisa', title: 'Deposit' },
+  { src: '/gogame-support.webp', alt: 'GoGame message center support', title: 'Support' },
+  { src: '/gogame-vip.webp', alt: 'GoGame VIP and help centre', title: 'VIP & Help' },
+  { src: '/gogame-bonus-v2.webp', alt: 'GoGame lobby promotions', title: 'Promos' },
 ];
 
 const features = [
   {
-    title: 'Casino Games in One APK',
-    text: 'Browse cards, slots, crash-style titles, fishing games, and sports markets from a single Android lobby built for quick sessions.',
+    title: 'One Lobby for Hot Games',
+    text: 'Open Hot, Mini Games, Slots, Poker, and sports-style markets from a single Android lobby built for quick sessions on mid-range phones.',
   },
   {
-    title: 'JazzCash & EasyPaisa',
-    text: 'Fund and cash out with the wallets Pakistani players already use. Always verify the number on screen before confirming a transfer.',
+    title: 'JazzCash, EasyPaisa & Bank',
+    text: 'Fund and cash out with wallets Pakistani players already use. Confirm the on-screen number, save your TID, and never share your PIN.',
   },
   {
-    title: 'Welcome & First Deposit Offers',
-    text: 'New accounts can claim signup and first-deposit promotions inside the Bonus centre — read wagering rules before you treat bonus funds as cash.',
+    title: '7-Day Check-in & First Deposit',
+    text: 'Login streaks and first-deposit boosts appear when offers are active — read wagering rules before you treat bonus funds as cash.',
   },
   {
-    title: 'VIP, Attendance & Rescue Rewards',
-    text: 'Daily attendance, VIP deposit tasks, weekly rescue, and rebate campaigns reward consistent play when you meet the stated conditions.',
+    title: 'VIP, Promo & Invite Tools',
+    text: 'Climb VIP tasks, open Promo for campaigns, and use Invite to share your referral link when friends register and stay active.',
   },
   {
-    title: 'Invite & Agent Commission',
-    text: 'Share your referral link, track subordinates, and unlock invitation-challenge rewards when friends register and stay active.',
+    title: '24/7 Message Center',
+    text: 'Use in-app Support, News, and Help Centre for deposit or cashout questions — prefer official chat over random WhatsApp numbers.',
   },
   {
     title: 'Lightweight Android Install',
-    text: `Compact APK (${APP_SIZE}) for ${APP_OS} devices. Download only from ${SITE_DOMAIN} to avoid fake copies.`,
+    text: `Compact APK (${APP_SIZE}) for ${APP_OS}. Download only from ${SITE_DOMAIN} to avoid fake copies.`,
   },
 ];
 
 const faqs = [
   {
-    q: 'Is Khelo786 free to download?',
+    q: 'Is GoGame free to download?',
     a: `Yes. The APK is free from ${SITE_DOMAIN}. Always use the official download button so you avoid modified or fake copies.`,
   },
   {
-    q: 'Which games can I play on Khelo786?',
-    a: 'Casino-style cards, slots, crash games, fishing titles, and sports markets may appear in the lobby. Availability can change with each app update.',
+    q: 'How do I deposit money on GoGame?',
+    a: 'Open Deposit, choose JazzCash or EasyPaisa, select the amount, complete payment, then submit the correct TID when asked. See our deposit guide for EasyPaisa steps.',
   },
   {
-    q: 'How do I deposit money on Khelo786?',
-    a: 'Open Wallet / Deposit, choose JazzCash or EasyPaisa, enter the amount, complete payment in your wallet app, then confirm the balance update. See our deposit guide for details.',
+    q: 'Recharge successful but money not credited?',
+    a: '1) Log in and check transaction records to confirm the recharge shows as successful. 2) Wait at least 15 minutes, then refresh your balance. 3) If it is still missing, contact customer service with the transaction ID, time, amount, and proof (SMS, receipt, or bank screenshot).',
   },
   {
-    q: 'How do I withdraw winnings?',
-    a: 'Open Withdraw, bind JazzCash or EasyPaisa in your own name, meet any turnover rules, enter the amount, and submit. Never pay a “release fee” to a private number.',
+    q: 'How to withdraw cash?',
+    a: "Open Cashout / Withdraw, enter the correct receiving account details (JazzCash, EasyPaisa, or bank in your own name), and submit. Never pay a private “release fee.”",
   },
   {
-    q: 'Does Khelo786 have bonuses and VIP rewards?',
-    a: 'Yes. First deposit, attendance, VIP tasks, rebates, rescue rewards, promo codes, and invitation challenges may appear under Activity / Bonus. Terms and wagering apply.',
+    q: 'What is the requirement to reload and cash out?',
+    a: 'After you reload (deposit), you need to generate valid bets in the games. A cashout can only be completed after the review for that order is passed.',
   },
   {
-    q: 'Can I earn from inviting friends?',
-    a: 'The Invitation Challenge and agent commission tools let you share a link and track invites. Rewards usually require successful registration and qualifying activity.',
+    q: 'How is Performance calculated?',
+    a: 'Performance refers to a player’s valid bets in the game. For example, if you referred 1 player and they have 1000 valid bets, that contributes 1000 Performance to you.',
   },
   {
-    q: 'Is Khelo786 available on iPhone or PC?',
+    q: 'Where can I check my Performance level?',
+    a: "Go to Referral and open Performance to check your Performance level. You can also open My Commission to see collectable commissions and settlement history.",
+  },
+  {
+    q: 'Where can I share the referral code?',
+    a: "Tap Referral in the lobby. Your exclusive QR code and referral link are at the bottom — save the image and share it.",
+  },
+  {
+    q: 'How to become an agent?',
+    a: 'Scan the QR code or open the referral link in a browser. Download the game and register, then use your exclusive QR code or referral link to invite others.',
+  },
+  {
+    q: 'Is GoGame available on iPhone or PC?',
     a: 'Primary install is Android APK. Some players open the mobile web lobby in a browser; on PC use an Android emulator — see our PC guide.',
   },
   {
-    q: 'Is Khelo786 safe and legal in Pakistan?',
+    q: 'Is GoGame safe and legal in Pakistan?',
     a: 'Download only from trusted sources, never share OTP/PIN, and play 18+. Online gaming rules in Pakistan can be complex — treat play as entertainment and check current local guidance.',
   },
 ];
@@ -156,7 +165,7 @@ export default function HomePage() {
         url: SITE_URL,
         logo: `${SITE_URL}${LOGO_PATH}`,
         description:
-          'Khelo786 official Pakistan APK guide — casino games, VIP rewards, JazzCash & EasyPaisa.',
+          'GoGame official Pakistan APK guide — slots, cards, check-in rewards, JazzCash & EasyPaisa.',
         areaServed: { '@type': 'Country', name: 'Pakistan', alternateName: 'PK' },
         contactPoint: {
           '@type': 'ContactPoint',
@@ -180,13 +189,7 @@ export default function HomePage() {
         operatingSystem: APP_OS,
         applicationCategory: 'GameApplication',
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'PKR' },
-        aggregateRating: {
-          '@type': 'AggregateRating',
-          ratingValue: '4.5',
-          ratingCount: '700000',
-          bestRating: '5',
-        },
-        downloadUrl: `${SITE_URL}/download-khelo786`,
+        downloadUrl: `${SITE_URL}/download-gogame`,
         softwareVersion: APP_VERSION,
         fileSize: APP_SIZE,
         image: `${SITE_URL}${LOGO_PATH}`,
@@ -210,35 +213,43 @@ export default function HomePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
       />
 
-      {/* Hero */}
+      {/* Hero — brand first */}
       <section className="relative py-10 md:py-16 px-4 overflow-visible">
         <div
-          className="absolute inset-0 opacity-30 pointer-events-none"
+          className="absolute inset-0 opacity-40 pointer-events-none"
           style={{
             background:
-              'radial-gradient(ellipse at 70% 20%, rgba(255,165,0,0.18), transparent 55%), radial-gradient(ellipse at 10% 80%, rgba(14,165,233,0.12), transparent 50%)',
+              'radial-gradient(ellipse at 70% 20%, rgba(168,230,58,0.16), transparent 55%), radial-gradient(ellipse at 10% 80%, rgba(34,120,50,0.14), transparent 50%)',
           }}
         />
         <div className="container mx-auto relative">
           <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-16">
             <div className="flex-1 text-center lg:text-left">
-              <h1 className="text-5xl md:text-6xl lg:text-7xl font-extrabold text-white mb-4 tracking-tight">
-                Khelo786
+              <h1 className="mb-4 flex justify-center lg:justify-start">
+                <Image
+                  src={HOME_LOGO_PATH}
+                  alt="GoGame"
+                  width={520}
+                  height={195}
+                  className="h-16 sm:h-20 md:h-24 lg:h-28 w-auto"
+                  priority
+                  unoptimized
+                />
               </h1>
-              <p className="text-xl md:text-2xl font-semibold mb-6 text-[#FFA500]">
+              <p className="text-xl md:text-2xl font-semibold mb-6 text-accent">
                 Pakistan&apos;s Real-Money Gaming APK 2026
               </p>
               <p className="text-lg text-gray-300 leading-relaxed mb-8 max-w-xl mx-auto lg:mx-0">
-                Casino games, VIP rewards, attendance bonuses, and JazzCash &amp; EasyPaisa wallets —
-                download the official Khelo786 APK only from the button below.
+                Slots, cards, crash titles, and sports markets with JazzCash &amp; EasyPaisa wallets —
+                download the official GoGame APK only from the button below.
               </p>
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 items-center lg:items-start justify-center lg:justify-start mb-8">
-                <DownloadButton size="lg" label="DOWNLOAD KHELO786" />
+                <DownloadButton size="lg" label="DOWNLOAD GOGAME" />
               </div>
               <div className="grid grid-cols-3 gap-4 max-w-md mx-auto lg:mx-0">
                 {[
-                  { n: '700K+', l: 'Downloads' },
                   { n: APP_SIZE, l: 'App Size' },
+                  { n: APP_OS, l: 'Android' },
                   { n: '18+', l: 'Players Only' },
                 ].map((s) => (
                   <div key={s.l} className="text-center lg:text-left">
@@ -250,43 +261,17 @@ export default function HomePage() {
               <p className="text-sm text-gray-500 mt-4">*Available for Android devices</p>
             </div>
             <div className="flex-shrink-0">
-              <div className="relative w-[300px] h-[300px] md:w-[380px] md:h-[380px]">
+              <div className="relative w-[260px] h-[460px] md:w-[300px] md:h-[520px] rounded-2xl overflow-hidden border border-gray-800 shadow-[0_20px_60px_rgba(0,0,0,0.5)]">
                 <Image
-                  src="/khelo786-game-logo-hero.png"
-                  alt="Khelo786 Official Logo — khelo786apk.com.pk"
-                  width={870}
-                  height={870}
-                  className="object-contain w-full h-full drop-shadow-[0_18px_40px_rgba(0,0,0,0.45)]"
+                  src="/gogame-lobby-v2.webp"
+                  alt="GoGame lobby — official APK preview on gogame-pk.pk"
+                  fill
+                  className="object-cover object-top"
                   priority
                   fetchPriority="high"
-                  unoptimized
+                  sizes="300px"
                 />
               </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Promo video */}
-      <section className="py-12 md:py-16 px-4 bg-secondary/30">
-        <div className="container mx-auto max-w-5xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-white text-center mb-4">
-            Watch Khelo786 in Action
-          </h2>
-          <p className="text-gray-300 text-center mb-8 max-w-xl mx-auto">
-            See the lobby, bonuses, and wallet flow before you download.
-          </p>
-          <div className="flex justify-center">
-            <div className="inline-block rounded-2xl overflow-hidden border border-gray-800 bg-black shadow-[0_20px_60px_rgba(0,0,0,0.45)]">
-              <video
-                className="block max-w-full h-auto max-h-[70vh] w-auto mx-auto object-contain"
-                controls
-                playsInline
-                preload="metadata"
-              >
-                <source src="/khelo786-promo.mp4" type="video/mp4" />
-                Your browser does not support the video tag.
-              </video>
             </div>
           </div>
         </div>
@@ -296,7 +281,7 @@ export default function HomePage() {
       <section className="py-10 px-4 bg-secondary/40">
         <div className="container mx-auto max-w-4xl">
           <h2 className="text-2xl md:text-3xl font-bold text-white text-center mb-6">
-            Khelo786 Download Info
+            GoGame Download Info
           </h2>
           <div className="overflow-x-auto rounded-xl border border-gray-800">
             <table className="w-full text-left">
@@ -311,51 +296,51 @@ export default function HomePage() {
             </table>
           </div>
           <div className="text-center mt-6">
-            <DownloadButton />
+            <DownloadButton label="DOWNLOAD GOGAME APK" />
           </div>
         </div>
       </section>
 
-      {/* Overview */}
+      {/* Overview — thorough homepage content */}
       <section className="py-12 md:py-16 px-4">
         <div className="container mx-auto max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">What is Khelo786?</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">What is GoGame?</h2>
           <div className="space-y-4 text-lg text-gray-300 leading-relaxed">
             <p>
               <Link href="/" className="text-accent hover:underline font-semibold">
-                Khelo786
+                GoGame
               </Link>{' '}
-              is a Pakistan-focused real-money gaming app that brings casino-style entertainment onto
-              Android phones. Players open one lobby for cards, slots, crash titles, fishing games,
-              and sports markets — then manage balance with JazzCash or EasyPaisa.
+              (also searched as Go Game) is a Pakistan-focused real-money gaming APK that puts slots,
+              poker-style cards, crash games, mini titles, and sports markets into one mobile lobby.
+              Players register with a +92 phone number, verify with OTP, then manage balance in PKR.
             </p>
             <p>
-              Beyond gameplay, Khelo786 highlights an Activity centre with first-deposit offers, daily
-              attendance, VIP deposit tasks, rebates, rescue rewards, promo codes, and invitation
-              challenges. Features can change by version, so always check what the current build shows
-              before depositing.
+              Unlike thin competitor pages that only say “earn real cash,” this guide explains the
+              flows Pakistani searchers actually ask for: how to install the APK, complete GoGame
+              login, deposit via JazzCash or EasyPaisa (including QR + TID), withdraw to a wallet in
+              your own name, and claim check-in or first-deposit offers without treating bonuses as
+              guaranteed income.
             </p>
             <p>
-              This site ({SITE_DOMAIN}) is the official guide for safe download, registration,
-              deposits, withdrawals, and bonus terms — with responsible play for adults 18+ only.
+              {SITE_DOMAIN} is the official informational hub for safe download, registration,
+              deposits, withdrawals, and reward terms — with responsible play for adults 18+ only.
             </p>
           </div>
         </div>
       </section>
 
-      {/* Why popular */}
       <section className="py-12 md:py-16 px-4 bg-secondary/30">
         <div className="container mx-auto max-w-4xl">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
-            Why Players Choose Khelo786 in Pakistan
+            Why Players Search GoGame in Pakistan
           </h2>
           <ul className="space-y-3 text-lg text-gray-300">
             {[
-              'Local payments: JazzCash & EasyPaisa for deposits and withdrawals in PKR.',
-              'Game mix: cards, slots, crash, fishing, and sports in one mobile lobby.',
-              'Reward stack: welcome, attendance, VIP, rebate, rescue, and invite campaigns.',
+              'Local payments: JazzCash, EasyPaisa, and bank channels for deposits and withdrawals in PKR.',
+              'Game mix: Aviator-style crash, JILI slots, cards, and sports tiles in one lobby.',
+              'Reward stack: 7-day check-in streaks, first-deposit boosts, VIP tasks, and invite campaigns.',
               'Mobile-first APK sized for mid-range Android phones on 3G/4G or Wi‑Fi.',
-              'Account tools: wallet, message centre, promo codes, and team/agent tracking.',
+              'Account tools: wallet, Promo tab, Message Center, and receiving-account binding.',
             ].map((item) => (
               <li key={item} className="flex gap-3">
                 <span className="text-accent font-bold">✓</span>
@@ -366,17 +351,16 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* How to start */}
       <section className="py-12 md:py-16 px-4">
         <div className="container mx-auto max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">How to Start with Khelo786</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">How to Start with GoGame</h2>
           <ol className="space-y-4">
             {[
               `Open ${SITE_DOMAIN} and tap Download for the official APK / register link.`,
               'Allow install from that source if Android asks, open the APK, and finish setup.',
-              'Launch Khelo786 and register with your mobile number (OTP) or log in.',
-              'Open Activity / Bonus to claim welcome, attendance, or download rewards shown.',
-              'Optional: deposit via JazzCash or EasyPaisa, then pick a game from the lobby.',
+              'Launch GoGame and register with your mobile number (OTP) or log in with password.',
+              'Open Promo / Activity to claim check-in, first-deposit, or invite rewards shown.',
+              'Optional: deposit via JazzCash or EasyPaisa (enter TID when the QR flow asks), then pick a game.',
               'Play responsibly (18+) and withdraw only when turnover and wallet rules are met.',
             ].map((step, i) => (
               <li key={step} className="flex gap-4 bg-secondary rounded-xl p-4 border border-gray-800">
@@ -388,115 +372,125 @@ export default function HomePage() {
             ))}
           </ol>
           <div className="mt-8 text-center">
-            <DownloadButton size="lg" label="DOWNLOAD KHELO786 NOW" />
+            <DownloadButton size="lg" label="DOWNLOAD GOGAME NOW" />
           </div>
         </div>
       </section>
 
-      {/* Rewards spotlight — content gap vs competitors */}
+      {/* Rewards — SERP/content gap vs thin competitor pages */}
       <section className="py-12 md:py-16 px-4 bg-secondary/30">
         <div className="container mx-auto max-w-5xl">
           <h2 className="text-3xl md:text-4xl font-bold text-white text-center mb-4">
-            Khelo786 Bonuses, VIP & Rewards
+            GoGame Bonuses, Check-in & VIP
           </h2>
           <p className="text-gray-300 text-center max-w-2xl mx-auto mb-10">
-            Competitors mention “promotions” vaguely — here is what players actually look for inside
-            Khelo786 Activity. Bonuses are not free cash; wagering and expiry rules apply.
+            Top ranking pages mention “daily bonuses” vaguely. Here is what players actually look for
+            inside GoGame Promo and wallet screens. Bonuses are not free cash; wagering and expiry
+            rules apply.
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {[
               {
-                title: 'First Deposit Bonus',
-                text: 'Boost your first top-up when the offer is active.',
-                img: '/KHELO786-GAME-FIRST-DEPOSIT-BONUS.webp',
+                title: 'First Deposit Boost',
+                text: 'Deposit presets often show bonus amounts when a first-top-up event is live.',
+                img: '/gogame-deposit.webp',
+                alt: 'GoGame deposit screen with first-top-up bonus amounts',
               },
               {
-                title: 'Attendance Rewards',
-                text: 'Check in daily to unlock streak-style gifts.',
-                img: '/KHELO786-GAME-ATTENDENCE-REWARDS.webp',
+                title: '7-Day Check-in Streak',
+                text: 'Login streaks and limited check-in pots appear on lobby banners when active.',
+                img: '/gogame-lobby-v2.webp',
+                alt: 'GoGame lobby banner showing check-in streak promotion',
               },
               {
                 title: 'VIP Deposit Tasks',
-                text: 'Climb VIP levels with deposit and play tasks.',
-                img: '/KHELO786-GAME-VIP-DEPOSIT-TASK.webp',
+                text: 'Climb VIP levels with deposit and play tasks shown in the VIP panel.',
+                img: '/gogame-vip.webp',
+                alt: 'GoGame VIP panel with deposit tasks',
               },
               {
-                title: 'Rebate & Cash Everyday',
-                text: 'Claim rebate and everyday cashback-style rewards.',
-                img: '/KHELO786-GAME-REBATE.webp',
+                title: 'Promo Campaigns',
+                text: 'Open the Promo tab for time-limited offers and reward feedback notices.',
+                img: '/gogame-bonus-v2.webp',
+                alt: 'GoGame promo and bonus campaigns screen',
               },
               {
-                title: 'Rescue Rewards',
-                text: 'Daily and weekly rescue help after tough sessions.',
-                img: '/KHELO786-GAME-WEEKLY-RESCUE-REWARD.webp',
+                title: 'Invite Friends',
+                text: 'Share your referral link and track invites — rewards need qualifying activity.',
+                img: '/gogame-support.webp',
+                alt: 'GoGame support and invite tools',
               },
               {
-                title: 'Invitation Challenge',
-                text: 'Invite friends and track team / agent commissions.',
-                img: '/KHELO786-GAME-INVITATION-CHALLANGE.webp',
+                title: 'Wallet Safety',
+                text: 'Bind EasyPaisa, JazzCash, or bank in your own name before requesting cashouts.',
+                img: '/gogame-withdraw.webp',
+                alt: 'GoGame withdraw receiving accounts for JazzCash and EasyPaisa',
               },
-            ].map((card) => (
-              <div
-                key={card.title}
-                className="bg-primary rounded-xl overflow-hidden border border-gray-800"
+            ].map((item) => (
+              <article
+                key={item.title}
+                className="flex items-start gap-3 bg-primary rounded-xl border border-gray-800 p-3 md:p-4"
               >
-                <Image
-                  src={card.img}
-                  alt={card.title}
-                  width={720}
-                  height={1280}
-                  sizes="(max-width: 640px) 100vw, 33vw"
-                  className="w-full h-48 object-cover object-top"
-                />
-                <div className="p-5">
-                  <h3 className="text-lg font-bold text-accent mb-2">{card.title}</h3>
-                  <p className="text-gray-300 text-sm leading-relaxed">{card.text}</p>
+                <div className="relative w-20 h-32 md:w-24 md:h-40 flex-shrink-0 rounded-lg overflow-hidden border border-gray-700">
+                  <Image
+                    src={item.img}
+                    alt={item.alt}
+                    fill
+                    className="object-cover object-top"
+                    sizes="96px"
+                  />
                 </div>
-              </div>
+                <div className="min-w-0 flex-1 pt-1">
+                  <h3 className="text-base md:text-lg font-bold text-accent mb-1.5 leading-snug">
+                    {item.title}
+                  </h3>
+                  <p className="text-gray-300 text-sm leading-relaxed">{item.text}</p>
+                </div>
+              </article>
             ))}
           </div>
           <p className="text-center mt-8">
             <Link
-              href="/blog/khelo786-welcome-bonus-guide"
+              href="/blog/gogame-welcome-bonus-guide"
               className="text-accent hover:underline font-semibold"
             >
-              Full Khelo786 bonus & VIP guide →
+              Full GoGame bonus & VIP guide →
             </Link>
           </p>
         </div>
       </section>
 
-      {/* Payments */}
+      {/* Payments — competitor gap: TID / QR detail */}
       <section className="py-12 md:py-16 px-4">
         <div className="container mx-auto max-w-4xl">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
-            JazzCash & EasyPaisa on Khelo786
+            JazzCash & EasyPaisa on GoGame
           </h2>
           <div className="space-y-4 text-lg text-gray-300 leading-relaxed">
             <p>
-              Pakistani players search heavily for <strong className="text-white">Khelo786 JazzCash</strong>{' '}
-              and <strong className="text-white">Khelo786 EasyPaisa</strong>. Deposits move funds from
-              your wallet into the app balance; withdrawals send eligible winnings back to a number in
-              your name.
+              Pakistani players search heavily for <strong className="text-white">GoGame JazzCash</strong>{' '}
+              and <strong className="text-white">GoGame EasyPaisa</strong>. Online deposit channels
+              often use QR or wallet transfer: you pay the amount shown, then paste the correct
+              11-digit TID so the balance can credit.
             </p>
             <p>
-              Before any transfer: confirm the recipient details shown in-app, save the transaction ID,
-              never share your PIN or OTP, and ignore anyone who asks for an extra “tax” or “release”
-              payment on WhatsApp.
+              Before any transfer: confirm the recipient details shown in-app, save the transaction
+              ID, never share your PIN or OTP, and ignore anyone who asks for an extra “tax” or
+              “release” payment on WhatsApp.
             </p>
           </div>
           <div className="grid md:grid-cols-2 gap-6 mt-8">
             <Link
-              href="/deposit-money-in-khelo786"
+              href="/deposit-money-in-gogame"
               className="bg-secondary rounded-xl p-6 border border-gray-800 hover:border-accent block"
             >
               <h3 className="text-xl font-bold text-accent mb-2">Deposit Guide</h3>
               <p className="text-gray-300 text-sm">
-                Step-by-step JazzCash & EasyPaisa top-ups, limits, and delayed-credit tips.
+                Step-by-step JazzCash & EasyPaisa top-ups, QR/TID tips, and delayed-credit help.
               </p>
             </Link>
             <Link
-              href="/withdraw-money-from-khelo786"
+              href="/withdraw-money-from-gogame"
               className="bg-secondary rounded-xl p-6 border border-gray-800 hover:border-accent block"
             >
               <h3 className="text-xl font-bold text-accent mb-2">Withdraw Guide</h3>
@@ -512,10 +506,11 @@ export default function HomePage() {
       <section className="py-12 md:py-16 bg-secondary/30 overflow-hidden">
         <div className="container mx-auto px-4 mb-10">
           <h2 className="text-3xl md:text-4xl font-bold text-white text-center mb-3">
-            Khelo786 App Screenshots
+            GoGame App Screenshots
           </h2>
           <p className="text-gray-300 text-center max-w-2xl mx-auto mb-8">
-            Use the arrows to browse login, deposit, bonuses, VIP, withdraw, invite, and more.
+            Browse lobby, deposit, promos, and support screens before you install. Register &amp; login
+            screens are shown on the account guide.
           </p>
         </div>
         <ScreenshotGallery shots={screenshots} />
@@ -525,7 +520,7 @@ export default function HomePage() {
       <section className="py-12 md:py-16 px-4">
         <div className="container mx-auto max-w-5xl">
           <h2 className="text-3xl md:text-4xl font-bold text-white text-center mb-10">
-            Top Features of Khelo786
+            Top Features of GoGame
           </h2>
           <div className="grid md:grid-cols-2 gap-5">
             {features.map((f, i) => (
@@ -540,21 +535,21 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Pros / cons — competitor gap */}
+      {/* Pros / cons */}
       <section className="py-12 md:py-16 px-4 bg-secondary/30">
         <div className="container mx-auto max-w-4xl">
           <h2 className="text-3xl md:text-4xl font-bold text-white text-center mb-10">
-            Khelo786 Pros & Cons
+            GoGame Pros & Cons
           </h2>
           <div className="grid md:grid-cols-2 gap-6">
             <div className="bg-primary rounded-xl p-6 border border-gray-800">
               <h3 className="text-xl font-bold text-accent mb-4">Pros</h3>
               <ul className="space-y-2 text-gray-300 text-sm">
-                <li>• Mobile lobby with many casino-style categories</li>
-                <li>• JazzCash & EasyPaisa wallet flows for Pakistan</li>
-                <li>• Rich Activity centre (VIP, attendance, rescue, invite)</li>
-                <li>• Lightweight APK and simple account navigation</li>
-                <li>• Referral / agent tools for inviting friends</li>
+                <li>• Mobile lobby with slots, cards, crash, and sports-style tiles</li>
+                <li>• JazzCash, EasyPaisa, and bank wallet flows for Pakistan</li>
+                <li>• Check-in streaks, first-deposit, VIP, and invite campaigns</li>
+                <li>• Lightweight APK and OTP phone registration</li>
+                <li>• In-app Message Center for deposit and cashout questions</li>
               </ul>
             </div>
             <div className="bg-primary rounded-xl p-6 border border-gray-800">
@@ -572,11 +567,9 @@ export default function HomePage() {
       </section>
 
       {/* Safety */}
-      <section className="py-12 md:py-16 px-4 bg-secondary/30">
+      <section className="py-12 md:py-16 px-4">
         <div className="container mx-auto max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
-            Stay Safe on Khelo786
-          </h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">Stay Safe on GoGame</h2>
           <ul className="space-y-3 text-gray-300">
             {[
               `Download only via ${SITE_DOMAIN} — ignore random Telegram/WhatsApp APK links.`,
@@ -592,8 +585,8 @@ export default function HomePage() {
             ))}
           </ul>
           <p className="mt-6">
-            <Link href="/blog/is-khelo786-safe-legal-pakistan" className="text-accent hover:underline">
-              Is Khelo786 safe & legal in Pakistan? →
+            <Link href="/blog/is-gogame-safe-legal-pakistan" className="text-accent hover:underline">
+              Is GoGame safe & legal in Pakistan? →
             </Link>
           </p>
         </div>
@@ -619,12 +612,12 @@ export default function HomePage() {
       {/* Final CTA */}
       <section className="py-14 px-4 bg-secondary/40">
         <div className="container mx-auto max-w-2xl text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Ready to Play Khelo786?</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Ready to Play GoGame?</h2>
           <p className="text-gray-300 mb-8">
             Get the official APK from {SITE_DOMAIN} — play responsibly, 18+ only.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 items-center justify-center">
-            <DownloadButton size="lg" label="DOWNLOAD KHELO786 APK" />
+            <DownloadButton size="lg" label="DOWNLOAD GOGAME APK" />
           </div>
         </div>
       </section>

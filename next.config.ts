@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 /**
- * Khelo786 - Next.js Configuration
+ * GoGame - Next.js Configuration
  */
 const nextConfig: NextConfig = {
   poweredByHeader: false,
@@ -15,7 +15,7 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "khelo786apk.com.pk",
+        hostname: "gogame-pk.pk",
       },
     ],
     formats: ["image/avif", "image/webp"],
@@ -27,46 +27,43 @@ const nextConfig: NextConfig = {
 
   async redirects() {
     return [
-      // Legacy PK365 → Khelo786
-      { source: "/download-pk365", destination: "/download-khelo786", permanent: true },
-      { source: "/deposit-money-in-pk365", destination: "/deposit-money-in-khelo786", permanent: true },
-      { source: "/withdraw-money-from-pk365", destination: "/withdraw-money-from-khelo786", permanent: true },
-      { source: "/pk365-for-pc", destination: "/khelo786-for-pc", permanent: true },
-      { source: "/PK365-Game-Icon.webp", destination: "/KHELO786-GAME-HERO-LOGO.webp", permanent: true },
-      // Legacy BN55 → Khelo786
-      { source: "/download-bn55", destination: "/download-khelo786", permanent: true },
-      { source: "/deposit-money-in-bn55", destination: "/deposit-money-in-khelo786", permanent: true },
-      { source: "/withdraw-money-from-bn55", destination: "/withdraw-money-from-khelo786", permanent: true },
-      { source: "/bn55-for-pc", destination: "/khelo786-for-pc", permanent: true },
-      { source: "/BN55.webp", destination: "/KHELO786-GAME-HERO-LOGO.webp", permanent: true },
-      // Older brand routes → Khelo786
-      { source: "/download-3-patti-world", destination: "/download-khelo786", permanent: true },
-      { source: "/deposit-money-in-3-patti-world", destination: "/deposit-money-in-khelo786", permanent: true },
-      { source: "/withdraw-money-from-3-patti-world", destination: "/withdraw-money-from-khelo786", permanent: true },
-      { source: "/3-patti-world-for-pc", destination: "/khelo786-for-pc", permanent: true },
-      { source: "/download-card-rummy", destination: "/download-khelo786", permanent: true },
-      { source: "/deposit-money-in-card-rummy", destination: "/deposit-money-in-khelo786", permanent: true },
-      { source: "/withdraw-money-from-card-rummy", destination: "/withdraw-money-from-khelo786", permanent: true },
-      { source: "/card-rummy-for-pc", destination: "/khelo786-for-pc", permanent: true },
-      // Legacy blog catch-alls → new Khelo786 blogs
-      { source: "/blog/is-bn55-real-or-fake", destination: "/blog/is-khelo786-safe-legal-pakistan", permanent: true },
-      { source: "/blog/create-bn55-account-and-login", destination: "/blog/create-khelo786-account-and-login", permanent: true },
-      { source: "/blog/tips-to-win-big-in-bn55", destination: "/blog/khelo786-welcome-bonus-guide", permanent: true },
-      { source: "/blog/bn55-app-review-2026", destination: "/blog/khelo786-app-review-2026", permanent: true },
-      { source: "/blog/bn55-bonuses-vip-guide", destination: "/blog/khelo786-welcome-bonus-guide", permanent: true },
-      { source: "/blog/how-to-use-bn55-app-pakistan-guide-2026", destination: "/blog/how-to-use-khelo786-app-pakistan-guide", permanent: true },
-      { source: "/blog/is-bn55-safe-legal-pakistan", destination: "/blog/is-khelo786-safe-legal-pakistan", permanent: true },
-      { source: "/blog/ways-to-earn-money-with-bn55-2026", destination: "/blog/ways-to-earn-money-with-khelo786-2026", permanent: true },
-      { source: "/blog/pk365-app-review-2026", destination: "/blog/khelo786-app-review-2026", permanent: true },
-      { source: "/blog/how-to-download-install-pk365-apk-pakistan", destination: "/blog/how-to-download-install-khelo786-apk-pakistan", permanent: true },
-      { source: "/blog/create-pk365-account-and-login", destination: "/blog/create-khelo786-account-and-login", permanent: true },
-      { source: "/blog/pk365-deposit-jazzcash-easypaisa-guide", destination: "/blog/khelo786-deposit-jazzcash-easypaisa-guide", permanent: true },
-      { source: "/blog/pk365-withdraw-money-guide", destination: "/blog/khelo786-withdraw-money-guide", permanent: true },
-      { source: "/blog/pk365-welcome-bonus-guide", destination: "/blog/khelo786-welcome-bonus-guide", permanent: true },
-      { source: "/blog/is-pk365-safe-legal-pakistan", destination: "/blog/is-khelo786-safe-legal-pakistan", permanent: true },
-      { source: "/blog/how-to-use-pk365-app-pakistan-guide", destination: "/blog/how-to-use-khelo786-app-pakistan-guide", permanent: true },
-      { source: "/blog/ways-to-earn-money-with-pk365-2026", destination: "/blog/ways-to-earn-money-with-khelo786-2026", permanent: true },
-      { source: "/blog/tips-to-win-big-in-pk365", destination: "/blog/khelo786-welcome-bonus-guide", permanent: true },
+      // Legacy Khelo786 → GoGame
+      { source: "/download-khelo786", destination: "/download-gogame", permanent: true },
+      { source: "/deposit-money-in-khelo786", destination: "/deposit-money-in-gogame", permanent: true },
+      { source: "/withdraw-money-from-khelo786", destination: "/withdraw-money-from-gogame", permanent: true },
+      { source: "/khelo786-for-pc", destination: "/gogame-for-pc", permanent: true },
+      // Legacy PK365 / BN55 → GoGame
+      { source: "/download-pk365", destination: "/download-gogame", permanent: true },
+      { source: "/deposit-money-in-pk365", destination: "/deposit-money-in-gogame", permanent: true },
+      { source: "/withdraw-money-from-pk365", destination: "/withdraw-money-from-gogame", permanent: true },
+      { source: "/pk365-for-pc", destination: "/gogame-for-pc", permanent: true },
+      { source: "/download-bn55", destination: "/download-gogame", permanent: true },
+      { source: "/deposit-money-in-bn55", destination: "/deposit-money-in-gogame", permanent: true },
+      { source: "/withdraw-money-from-bn55", destination: "/withdraw-money-from-gogame", permanent: true },
+      { source: "/bn55-for-pc", destination: "/gogame-for-pc", permanent: true },
+      // Legacy blogs → GoGame blogs
+      { source: "/blog/how-to-download-install-khelo786-apk-pakistan", destination: "/blog/how-to-download-install-gogame-apk-pakistan", permanent: true },
+      { source: "/blog/create-khelo786-account-and-login", destination: "/blog/create-gogame-account-and-login", permanent: true },
+      { source: "/blog/khelo786-deposit-jazzcash-easypaisa-guide", destination: "/blog/gogame-deposit-jazzcash-easypaisa-guide", permanent: true },
+      { source: "/blog/khelo786-withdraw-money-guide", destination: "/blog/gogame-withdraw-money-guide", permanent: true },
+      { source: "/blog/khelo786-app-review-2026", destination: "/blog/gogame-app-review-2026", permanent: true },
+      { source: "/blog/is-khelo786-safe-legal-pakistan", destination: "/blog/is-gogame-safe-legal-pakistan", permanent: true },
+      { source: "/blog/khelo786-welcome-bonus-guide", destination: "/blog/gogame-welcome-bonus-guide", permanent: true },
+      { source: "/blog/how-to-use-khelo786-app-pakistan-guide", destination: "/blog/how-to-use-gogame-app-pakistan-guide", permanent: true },
+      { source: "/blog/ways-to-earn-money-with-khelo786-2026", destination: "/blog/gogame-welcome-bonus-guide", permanent: true },
+      { source: "/blog/pk365-app-review-2026", destination: "/blog/gogame-app-review-2026", permanent: true },
+      { source: "/blog/how-to-download-install-pk365-apk-pakistan", destination: "/blog/how-to-download-install-gogame-apk-pakistan", permanent: true },
+      { source: "/blog/create-pk365-account-and-login", destination: "/blog/create-gogame-account-and-login", permanent: true },
+      { source: "/blog/pk365-deposit-jazzcash-easypaisa-guide", destination: "/blog/gogame-deposit-jazzcash-easypaisa-guide", permanent: true },
+      { source: "/blog/pk365-withdraw-money-guide", destination: "/blog/gogame-withdraw-money-guide", permanent: true },
+      { source: "/blog/pk365-welcome-bonus-guide", destination: "/blog/gogame-welcome-bonus-guide", permanent: true },
+      { source: "/blog/is-pk365-safe-legal-pakistan", destination: "/blog/is-gogame-safe-legal-pakistan", permanent: true },
+      { source: "/blog/how-to-use-pk365-app-pakistan-guide", destination: "/blog/how-to-use-gogame-app-pakistan-guide", permanent: true },
+      { source: "/blog/ways-to-earn-money-with-pk365-2026", destination: "/blog/gogame-welcome-bonus-guide", permanent: true },
+      { source: "/blog/bn55-app-review-2026", destination: "/blog/gogame-app-review-2026", permanent: true },
+      { source: "/blog/create-bn55-account-and-login", destination: "/blog/create-gogame-account-and-login", permanent: true },
+      { source: "/blog/is-bn55-safe-legal-pakistan", destination: "/blog/is-gogame-safe-legal-pakistan", permanent: true },
+      { source: "/blog/bn55-bonuses-vip-guide", destination: "/blog/gogame-welcome-bonus-guide", permanent: true },
     ];
   },
 
