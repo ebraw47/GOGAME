@@ -5,7 +5,7 @@ import BlogPostSchema from '@/components/BlogPostSchema';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import DownloadButton from '@/components/DownloadButton';
 import HowToSchema from '@/components/HowToSchema';
-import { APP_OS, APP_SIZE, BRAND_NAME, SITE_URL, SUPPORT_EMAIL } from '@/lib/constants';
+import { APP_OS, APP_SIZE, BRAND_NAME, SITE_URL } from '@/lib/constants';
 
 const SLUG = 'how-to-use-gogame-app-pakistan-guide';
 const PAGE_URL = `${SITE_URL}/blog/${SLUG}`;
@@ -230,7 +230,7 @@ export default function Page() {
         <p>
           If something goes wrong (a delayed deposit, a pending withdrawal, an unclear bonus), open the{' '}
           <strong>Message Center</strong> first. You can also email{' '}
-          <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a> or use our{' '}
+          <Link href="/contact-us">Contact Us</Link> or use our{' '}
           <Link href="/contact-us">contact page</Link>. Always include your registered number, the TID or
           reference, the amount, the time and a screenshot, but never your password or OTP.
         </p>
@@ -289,7 +289,7 @@ export default function Page() {
         <p>JazzCash, EasyPaisa and bank transfer in PKR; availability is shown in the app.</p>
         <h3>How do I contact support?</h3>
         <p>
-          Message Center in the app, or <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>.
+          Message Center in the app, or <Link href="/contact-us">Contact Us</Link>.
         </p>
       </BlogArticle>
     </>

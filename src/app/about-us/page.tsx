@@ -5,12 +5,9 @@ import Link from 'next/link';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import {
   BRAND_NAME,
-  DOWNLOAD_APP_URL,
-  FACEBOOK_URL,
   LOGO_PATH,
   SITE_DOMAIN,
   SITE_URL,
-  SUPPORT_EMAIL,
 } from '@/lib/constants';
 
 const PAGE_URL = `${SITE_URL}/about-us`;
@@ -91,9 +88,7 @@ export default function AboutPage() {
       url: SITE_URL,
       logo: `${SITE_URL}${LOGO_PATH}`,
       description: `${BRAND_NAME} guide site for Pakistan: download, JazzCash and EasyPaisa deposits and withdrawals, and responsible play for adults 18+.`,
-      email: SUPPORT_EMAIL,
       areaServed: { '@type': 'Country', name: 'Pakistan' },
-      sameAs: [FACEBOOK_URL],
     },
   };
 
@@ -144,16 +139,11 @@ export default function AboutPage() {
                   We explain how to download it safely, fund your wallet, cash out and stay protected.
                 </p>
                 <p className="text-lg text-gray-300 leading-relaxed">
-                  Ready to start?{' '}
-                  <a
-                    href={DOWNLOAD_APP_URL}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-accent hover:underline font-semibold"
-                  >
-                    Open the official {BRAND_NAME} link
-                  </a>{' '}
-                  or begin with our <Link href="/download-gogame" className="text-accent hover:underline font-semibold">install guide</Link>.
+                  Ready to start? Begin with our{' '}
+                  <Link href="/download-gogame" className="text-accent hover:underline font-semibold">
+                    install guide
+                  </Link>
+                  .
                 </p>
               </div>
             </div>

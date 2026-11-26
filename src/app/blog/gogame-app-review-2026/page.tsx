@@ -4,7 +4,7 @@ import BlogArticle, { Callout, Figure, TableWrap } from '@/components/BlogArticl
 import BlogPostSchema from '@/components/BlogPostSchema';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import DownloadButton from '@/components/DownloadButton';
-import { APP_OS, APP_SIZE, BRAND_NAME, SITE_URL, SUPPORT_EMAIL } from '@/lib/constants';
+import { APP_OS, APP_SIZE, BRAND_NAME, SITE_URL } from '@/lib/constants';
 
 const SLUG = 'gogame-app-review-2026';
 const PAGE_URL = `${SITE_URL}/blog/${SLUG}`;
@@ -105,7 +105,7 @@ export default function Page() {
               <tr><td>Sign-up</td><td>Pakistani number (+92) with OTP</td></tr>
               <tr><td>Payments</td><td>JazzCash, EasyPaisa, bank transfer (PKR)</td></tr>
               <tr><td>Rewards</td><td>Welcome rewards, 7-day check-in, first deposit tiers, VIP, referrals</td></tr>
-              <tr><td>Support</td><td>In-app Message Center and {SUPPORT_EMAIL}</td></tr>
+              <tr><td>Support</td><td>In-app Message Center</td></tr>
               <tr><td>Age</td><td>18+</td></tr>
             </tbody>
           </table>
@@ -177,7 +177,7 @@ export default function Page() {
         <h2>Customer support</h2>
         <p>
           Help comes through the in-app <strong>Message Center</strong> and the help section, plus email at{' '}
-          <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>. Message Center is also where official
+          <Link href="/contact-us">Contact Us</Link>. Message Center is also where official
           notices appear, which makes it handy for checking whether a notice is real.
         </p>
         <Figure
@@ -250,7 +250,7 @@ export default function Page() {
         </p>
         <h3>Where can I get support?</h3>
         <p>
-          In-app Message Center, or <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>, or the{' '}
+          In-app Message Center, or <Link href="/contact-us">Contact Us</Link>, or the{' '}
           <Link href="/contact-us">contact page</Link>.
         </p>
 

@@ -5,7 +5,7 @@ import BlogPostSchema from '@/components/BlogPostSchema';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import DownloadButton from '@/components/DownloadButton';
 import HowToSchema from '@/components/HowToSchema';
-import { BRAND_NAME, SITE_URL, SUPPORT_EMAIL } from '@/lib/constants';
+import { BRAND_NAME, SITE_URL } from '@/lib/constants';
 
 const SLUG = 'create-gogame-account-and-login';
 const PAGE_URL = `${SITE_URL}/blog/${SLUG}`;
@@ -196,7 +196,7 @@ export default function Page() {
         <p>
           Use the <em>Forgot password</em> option on the login screen and verify with an OTP sent to the
           registered number. If you no longer have that SIM, email{' '}
-          <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a> with your username/number and a description
+          <Link href="/contact-us">Contact Us</Link> with your username/number and a description
           of recent activity; do not send your password.
         </p>
         <h3>Stuck on loading screen</h3>

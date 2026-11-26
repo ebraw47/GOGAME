@@ -3,7 +3,7 @@ import Link from 'next/link';
 import BlogArticle, { Callout, Figure } from '@/components/BlogArticle';
 import BlogPostSchema from '@/components/BlogPostSchema';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
-import { BRAND_NAME, SITE_DOMAIN, SITE_URL, SUPPORT_EMAIL } from '@/lib/constants';
+import { BRAND_NAME, SITE_DOMAIN, SITE_URL } from '@/lib/constants';
 
 const SLUG = 'is-gogame-safe-legal-pakistan';
 const PAGE_URL = `${SITE_URL}/blog/${SLUG}`;
@@ -131,7 +131,7 @@ export default function Page() {
         <h3>4. Fake support on social media</h3>
         <p>
           When you post a complaint, impersonators message you offering to fix it. Contact support only via
-          the in-app Message Center, <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a> or our{' '}
+          the in-app Message Center, <Link href="/contact-us">Contact Us</Link> or our{' '}
           <Link href="/contact-us">contact page</Link>.
         </p>
         <Figure
@@ -222,7 +222,7 @@ export default function Page() {
         </p>
         <h3>Who can I contact about {BRAND_NAME}?</h3>
         <p>
-          Use <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a> or the{' '}
+          Use <Link href="/contact-us">Contact Us</Link> or the{' '}
           <Link href="/contact-us">contact page</Link>.
         </p>
       </BlogArticle>

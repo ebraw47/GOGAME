@@ -7,10 +7,8 @@ import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import ScreenshotGallery from '@/components/ScreenshotGallery';
 import {
   BRAND_NAME,
-  DOWNLOAD_APP_URL,
   LOGO_PATH,
   SITE_URL,
-  SUPPORT_EMAIL,
 } from '@/lib/constants';
 
 const depositGuideShots = [
@@ -148,7 +146,7 @@ const tidFixes = [
   },
   {
     title: 'Money left my wallet but no credit',
-    text: `Wait a few minutes, check the Message Center, then email ${SUPPORT_EMAIL} with your registered number, the amount, the time of payment, the TID and a screenshot of the receipt.`,
+    text: `Wait a few minutes, check the Message Center, then contact support via the in-app Message Center with your registered number, the amount, the time of payment, the TID and a screenshot of the receipt.`,
   },
 ];
 
@@ -265,16 +263,11 @@ export default function DepositMoneyPage() {
                   {BRAND_NAME}
                 </Link>
                 , you add PKR to your wallet using JazzCash or EasyPaisa. If you have not installed the app
-                yet,{' '}
-                <a
-                  href={DOWNLOAD_APP_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-accent hover:underline font-semibold"
-                >
-                  open the official GoGame link
-                </a>{' '}
-                or read the <Link href="/download-gogame" className="text-accent hover:underline font-semibold">download and install guide</Link> first.
+                yet, read the{' '}
+                <Link href="/download-gogame" className="text-accent hover:underline font-semibold">
+                  download and install guide
+                </Link>{' '}
+                first.
               </p>
               <p className="text-lg text-gray-300 leading-relaxed mb-6">
                 This page covers the full deposit flow, including the two things most beginners get stuck on:
@@ -419,7 +412,7 @@ export default function DepositMoneyPage() {
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">Ready to Fund Your Wallet?</h2>
             <p className="text-lg text-gray-300 mb-8">
-              Open the official GoGame app and deposit responsibly. Need help? Email {SUPPORT_EMAIL}.
+              Open the official GoGame app and deposit responsibly. Need help? Use the in-app Message Center or our Contact Us page.
             </p>
             <DownloadButton label="DOWNLOAD GOGAME" />
             <p className="text-sm text-gray-500 mt-6">18+ only. Play responsibly.</p>

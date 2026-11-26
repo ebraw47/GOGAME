@@ -5,7 +5,7 @@ import BlogPostSchema from '@/components/BlogPostSchema';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import DownloadButton from '@/components/DownloadButton';
 import HowToSchema from '@/components/HowToSchema';
-import { APP_OS, APP_SIZE, BRAND_NAME, SITE_URL, SUPPORT_EMAIL } from '@/lib/constants';
+import { APP_OS, APP_SIZE, BRAND_NAME, SITE_URL } from '@/lib/constants';
 
 const SLUG = 'how-to-download-install-gogame-apk-pakistan';
 const PAGE_URL = `${SITE_URL}/blog/${SLUG}`;
@@ -248,7 +248,7 @@ export default function Page() {
         <p>{APP_OS}.</p>
         <h3>Where do I get help if the install fails?</h3>
         <p>
-          Write to <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a> with your phone model, Android
+          Visit <Link href="/contact-us">Contact Us</Link> with your phone model, Android
           version and a screenshot of the error. You can also use the in-app Message Center after you log in.
         </p>
 

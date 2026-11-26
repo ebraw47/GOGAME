@@ -7,7 +7,7 @@ import { BRAND_NAME, SITE_URL, SUPPORT_EMAIL } from '@/lib/constants';
 
 const PAGE_URL = `${SITE_URL}/contact-us`;
 const TITLE = `Contact ${BRAND_NAME} Support | Help & Questions`;
-const DESCRIPTION = `Contact ${BRAND_NAME} support at ${SUPPORT_EMAIL} for help with deposits, TID issues, withdrawals, login or privacy questions. Adults 18+ only.`;
+const DESCRIPTION = `Contact ${BRAND_NAME} at ${SUPPORT_EMAIL} for help with deposits, TID issues, withdrawals, login or privacy questions. Adults 18+ only.`;
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -15,7 +15,6 @@ export const metadata: Metadata = {
   keywords: [
     'contact GoGame',
     'GoGame support',
-    'GoGame email',
     'GoGame help',
     'GoGame deposit support',
     'GoGame withdrawal support',
@@ -78,8 +77,9 @@ export default function Contact() {
       url: SITE_URL,
       contactPoint: {
         '@type': 'ContactPoint',
-        email: SUPPORT_EMAIL,
         contactType: 'Customer Support',
+        email: SUPPORT_EMAIL,
+        url: PAGE_URL,
         areaServed: 'PK',
         availableLanguage: ['English', 'Urdu'],
       },
@@ -115,7 +115,8 @@ export default function Contact() {
               <Link href="/about-us" className="text-accent hover:underline font-semibold">
                 this site
               </Link>
-              ? Send us an email and we will get back to you as soon as we can.
+              ? Email us or use the in-app Message Center for account and payment issues. Use the guides
+              below for step-by-step help.
             </p>
 
             <div className="grid md:grid-cols-3 gap-6 items-center">
@@ -170,9 +171,9 @@ export default function Contact() {
             </ul>
             <div className="bg-red-900/20 border-l-4 border-red-500 rounded-r-lg p-4 mt-6">
               <p className="text-gray-300 text-sm leading-relaxed">
-                <strong className="text-white">Beware of impostors:</strong> we will never ask for your
-                PIN, OTP or password, and we will never ask you to pay a &quot;release fee&quot; to a
-                private number. Our only official support email is {SUPPORT_EMAIL}.
+                <strong className="text-white">Beware of impostors:</strong> we will never ask for your PIN,
+                OTP or password, and we will never ask you to pay a &quot;release fee&quot; to a private
+                number. Our only official support email is {SUPPORT_EMAIL}.
               </p>
             </div>
           </div>

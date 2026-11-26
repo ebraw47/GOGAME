@@ -7,15 +7,16 @@ export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://gogame-pk.p
 export const SITE_DOMAIN = 'gogame-pk.pk';
 export const SUPPORT_EMAIL = 'support@gogame-pk.pk';
 
-/** Official referral / register + download entry */
+/** Official APK / register download entry */
 export const DOWNLOAD_APP_URL =
   process.env.NEXT_PUBLIC_DOWNLOAD_URL ||
-  'https://gogame.bet/#/register';
+  'https://download.gogamevip.com/?id=333499067';
 
-/** Official Facebook page (update when brand page is live) */
+/** Official Facebook page */
 export const FACEBOOK_URL =
   process.env.NEXT_PUBLIC_FACEBOOK_URL ||
-  'https://www.facebook.com/';
+  'https://www.facebook.com/share/1DpZAfSPrs/?mibextid=wwXIfr';
+
 export const APP_VERSION = 'Latest 2026';
 export const APP_SIZE = '~10MB';
 export const APP_OS = 'Android 5.0+';

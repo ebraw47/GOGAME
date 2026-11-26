@@ -7,7 +7,7 @@ import Footer from "@/components/Footer";
 import DeferredStyles from "@/components/DeferredStyles";
 import ScrollToTopWrapper from "@/components/ScrollToTopWrapper";
 import WebVitalsTracker from "@/components/WebVitalsTracker";
-import { BRAND_NAME, LOGO_PATH, SITE_URL, SUPPORT_EMAIL, FACEBOOK_URL } from "@/lib/constants";
+import { BRAND_NAME, FACEBOOK_URL, LOGO_PATH, SITE_URL, SUPPORT_EMAIL } from "@/lib/constants";
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -104,7 +104,6 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "GoGame Pakistan Free Download Official APK 2026",
     description: "Download GoGame APK. Slots, cards, check-in rewards, JazzCash & EasyPaisa.",
-    creator: "@gogamepk",
     images: [
       {
         url: `${SITE_URL}/feature/twitter-card.webp`,
@@ -210,12 +209,11 @@ export default function RootLayout({
                 "@type": "ContactPoint",
                 "contactType": "Customer Support",
                 "email": SUPPORT_EMAIL,
+                "url": `${SITE_URL}/contact-us`,
                 "areaServed": "PK",
                 "availableLanguage": ["English", "Urdu"]
               },
-              "sameAs": [
-                FACEBOOK_URL
-              ]
+              "sameAs": [FACEBOOK_URL]
             })
           }}
         />

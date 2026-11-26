@@ -5,7 +5,7 @@ import BlogPostSchema from '@/components/BlogPostSchema';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import DownloadButton from '@/components/DownloadButton';
 import HowToSchema from '@/components/HowToSchema';
-import { BRAND_NAME, SITE_URL, SUPPORT_EMAIL } from '@/lib/constants';
+import { BRAND_NAME, SITE_URL } from '@/lib/constants';
 
 const SLUG = 'gogame-withdraw-money-guide';
 const PAGE_URL = `${SITE_URL}/blog/${SLUG}`;
@@ -230,7 +230,7 @@ export default function Page() {
             If someone tells you to pay a <strong>release fee, tax, unlock charge, VIP upgrade fee or
             &ldquo;verification deposit&rdquo;</strong> to get your own withdrawal, it is a scam. Do not pay
             it, do not share your OTP or PIN, and stop talking to that person. Report it to{' '}
-            <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>.
+            <Link href="/contact-us">Contact Us</Link>.
           </p>
         </Callout>
 
@@ -242,7 +242,7 @@ export default function Page() {
           <li>A screenshot of the withdrawal status page.</li>
         </ul>
         <p>
-          Use the Message Center in the app, or write to <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>.
+          Use the Message Center in the app, or visit <Link href="/contact-us">Contact Us</Link>.
           More options are listed on the <Link href="/contact-us">contact page</Link>.
         </p>
         <Figure

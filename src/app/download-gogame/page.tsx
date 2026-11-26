@@ -12,7 +12,6 @@ import {
   LOGO_PATH,
   SITE_DOMAIN,
   SITE_URL,
-  SUPPORT_EMAIL,
 } from '@/lib/constants';
 
 const PAGE_URL = `${SITE_URL}/download-gogame`;
@@ -119,7 +118,7 @@ const features = [
   },
   {
     title: 'In-App Support',
-    text: `Use the Message Center and support options in the app, or email ${SUPPORT_EMAIL} for help.`,
+    text: `Use the Message Center and support options in the app, or visit Contact Us for help.`,
   },
   {
     title: 'Responsible Play Tools',
@@ -142,7 +141,7 @@ const troubleshooting = [
   },
   {
     q: 'OTP not arriving',
-    a: `Check your signal and number format (+92), wait a minute and request again. If the problem continues, email ${SUPPORT_EMAIL}.`,
+    a: `Check your signal and number format (+92), wait a minute and request again. If the problem continues, visit Contact Us or use the in-app Message Center.`,
   },
 ];
 

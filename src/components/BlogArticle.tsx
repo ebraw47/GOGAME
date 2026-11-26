@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import type { ReactNode } from 'react';
-import { BRAND_NAME, SUPPORT_EMAIL } from '@/lib/constants';
+import { BRAND_NAME } from '@/lib/constants';
 
 export type RelatedLink = { href: string; label: string };
 
@@ -145,11 +145,11 @@ export default function BlogArticle({
 
         <p className="mt-8 text-sm text-gray-500">
           18+ only. {BRAND_NAME} is for adult entertainment; never play with money you cannot afford to
-          lose. We are an independent guide site. Questions? Email{' '}
-          <a href={`mailto:${SUPPORT_EMAIL}`} className="text-accent hover:underline">
-            {SUPPORT_EMAIL}
-          </a>
-          .
+          lose. We are an independent guide site. Questions? Visit our{' '}
+          <Link href="/contact-us" className="text-accent hover:underline">
+            Contact Us
+          </Link>{' '}
+          page or use the in-app Message Center.
         </p>
       </article>
     </div>

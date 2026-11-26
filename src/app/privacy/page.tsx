@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
-import { BRAND_NAME, SITE_DOMAIN, SITE_URL, SUPPORT_EMAIL } from '@/lib/constants';
+import { BRAND_NAME, SITE_DOMAIN, SITE_URL } from '@/lib/constants';
 
 const PAGE_URL = `${SITE_URL}/privacy`;
 const TITLE = `Privacy Policy | ${BRAND_NAME}`;
@@ -27,7 +27,6 @@ export const metadata: Metadata = {
 
 const personalData = [
   'Mobile phone number (for account registration and OTP)',
-  'Email address (optional, when you contact support)',
   'Device information (model, operating system, identifiers)',
   'IP address and approximate location',
   'JazzCash / EasyPaisa or bank details you provide for transactions',
@@ -49,7 +48,7 @@ const uses = [
   'To verify identity, confirm age (18+) and prevent fraud or abuse',
   'To process deposits and withdrawals and match TIDs to accounts',
   'To notify you about changes, updates or account activity',
-  'To provide customer support by email or in the app',
+  'To provide customer support in the app Message Center',
   'To send offers or notices you have agreed to receive',
   'To monitor fair play and keep the service secure',
   'To comply with legal obligations in Pakistan',
@@ -137,9 +136,7 @@ export default function PrivacyPolicyPage() {
                 <p className="text-gray-300">
                   If you are a parent or guardian and believe a minor has provided us with personal
                   information, contact us at{' '}
-                  <a href={`mailto:${SUPPORT_EMAIL}`} className="text-accent hover:underline">
-                    {SUPPORT_EMAIL}
-                  </a>{' '}
+                  <Link href="/contact-us" className="text-accent hover:underline">Contact Us</Link>{' '}
                   and we will take steps to remove it.
                 </p>
               </div>
@@ -175,7 +172,7 @@ export default function PrivacyPolicyPage() {
                 </p>
                 <p className="text-gray-300">
                   We never ask for your wallet PIN, OTP or password. If someone claiming to be from{' '}
-                  {BRAND_NAME} asks for them, do not respond and report it to {SUPPORT_EMAIL}.
+                  {BRAND_NAME} asks for them, do not respond and report it via the in-app Message Center or our Contact Us page.
                 </p>
               </div>
 
@@ -226,10 +223,8 @@ export default function PrivacyPolicyPage() {
                   ))}
                 </ul>
                 <p className="text-gray-300 mt-4">
-                  To exercise any of these rights, email{' '}
-                  <a href={`mailto:${SUPPORT_EMAIL}`} className="text-accent hover:underline">
-                    {SUPPORT_EMAIL}
-                  </a>
+                  To exercise any of these rights, visit{' '}
+                  <Link href="/contact-us" className="text-accent hover:underline">Contact Us</Link>
                   .
                 </p>
               </div>
@@ -286,9 +281,7 @@ export default function PrivacyPolicyPage() {
                 <ul className="space-y-3 text-gray-300">
                   <li>
                     <strong className="text-white mr-2">Email:</strong>
-                    <a href={`mailto:${SUPPORT_EMAIL}`} className="text-accent hover:underline">
-                      {SUPPORT_EMAIL}
-                    </a>
+                    <Link href="/contact-us" className="text-accent hover:underline">Contact Us</Link>
                   </li>
                   <li>
                     <strong className="text-white mr-2">Website:</strong>

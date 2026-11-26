@@ -6,10 +6,8 @@ import DownloadButton from '@/components/DownloadButton';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import {
   BRAND_NAME,
-  DOWNLOAD_APP_URL,
   LOGO_PATH,
   SITE_URL,
-  SUPPORT_EMAIL,
 } from '@/lib/constants';
 
 const PAGE_URL = `${SITE_URL}/withdraw-money-from-gogame`;
@@ -88,7 +86,7 @@ const scams = [
   },
   {
     title: 'Fake support on WhatsApp / Telegram',
-    text: `Only trust support inside the official app or email at ${SUPPORT_EMAIL}. Never share your OTP, PIN or password with anyone.`,
+    text: `Only trust support inside the official app or our Contact Us page. Never share your OTP, PIN or password with anyone.`,
   },
   {
     title: 'Withdraw to another person\u2019s account',
@@ -212,15 +210,10 @@ export default function WithdrawMoneyPage() {
                   {BRAND_NAME}
                 </Link>{' '}
                 lets eligible players send their withdrawable balance to a JazzCash, EasyPaisa or bank account
-                in PKR. If you have not installed the app yet,{' '}
-                <a
-                  href={DOWNLOAD_APP_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-accent hover:underline font-semibold"
-                >
-                  open the official GoGame link
-                </a>{' '}
+                in PKR. If you have not installed the app yet, follow the{' '}
+                <Link href="/download-gogame" className="text-accent hover:underline font-semibold">
+                  download guide
+                </Link>{' '}
                 and then{' '}
                 <Link href="/deposit-money-in-gogame" className="text-accent hover:underline font-semibold">
                   deposit money in GoGame
@@ -338,9 +331,7 @@ export default function WithdrawMoneyPage() {
             </div>
             <p className="text-center text-gray-400 text-sm mt-8">
               Already paid someone? Stop all further payments, keep screenshots and email{' '}
-              <a href={`mailto:${SUPPORT_EMAIL}`} className="text-accent hover:underline">
-                {SUPPORT_EMAIL}
-              </a>
+              <Link href="/contact-us" className="text-accent hover:underline">Contact Us</Link>
               . You may also report fraud to the FIA National Cyber Crime Reporting Centre.
             </p>
           </div>
@@ -361,7 +352,7 @@ export default function WithdrawMoneyPage() {
                 <li>Confirm turnover or bonus wagering requirements have been met.</li>
                 <li>Update the app to the latest official version.</li>
                 <li>
-                  Email {SUPPORT_EMAIL} with your registered number, amount, request time and a screenshot.
+                  Contact support via the in-app Message Center with your registered number, amount, request time and a screenshot.
                 </li>
               </ul>
               <p className="text-gray-400 text-sm">

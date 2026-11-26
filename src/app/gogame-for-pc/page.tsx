@@ -9,7 +9,6 @@ import {
   APP_SIZE,
   APP_VERSION,
   BRAND_NAME,
-  DOWNLOAD_APP_URL,
   LOGO_PATH,
   SITE_DOMAIN,
   SITE_URL,
@@ -255,15 +254,10 @@ export default function GoGameForPCPage() {
             is made for Android phones, but you can run it on a Windows PC or laptop with an Android
             emulator such as BlueStacks. This guide covers requirements, setup and safety. If you just want
             the phone version, use the{' '}
-            <a
-              href={DOWNLOAD_APP_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-accent hover:underline font-semibold"
-            >
-              official GoGame link
-            </a>{' '}
-            or the <Link href="/download-gogame" className="text-accent hover:underline font-semibold">Android install guide</Link>. For adults aged 18+ only.
+            <Link href="/download-gogame" className="text-accent hover:underline font-semibold">
+              Android install guide
+            </Link>
+            . For adults aged 18+ only.
           </p>
         </div>
 

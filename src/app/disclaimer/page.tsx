@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
-import { BRAND_NAME, SITE_DOMAIN, SITE_URL, SUPPORT_EMAIL } from '@/lib/constants';
+import { BRAND_NAME, SITE_DOMAIN, SITE_URL } from '@/lib/constants';
 
 const PAGE_URL = `${SITE_URL}/disclaimer`;
 const TITLE = `Disclaimer | ${BRAND_NAME} Legal & Responsible Gaming Notice`;
@@ -194,7 +194,7 @@ export default function Disclaimer() {
             <div className="mt-12 p-6 bg-primary rounded-xl border-2 border-accent">
               <h2 className="text-2xl font-bold mb-4 text-white">Questions?</h2>
               <p className="text-gray-300 mb-4">
-                If you have questions about this disclaimer, email {SUPPORT_EMAIL} or visit our contact page.
+                If you have questions about this disclaimer, visit our contact page.
               </p>
               <Link
                 href="/contact-us"

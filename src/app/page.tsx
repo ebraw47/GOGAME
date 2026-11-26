@@ -13,7 +13,6 @@ import {
   LOGO_PATH,
   SITE_DOMAIN,
   SITE_URL,
-  SUPPORT_EMAIL,
 } from '@/lib/constants';
 
 export const metadata: Metadata = {
@@ -170,7 +169,7 @@ export default function HomePage() {
         contactPoint: {
           '@type': 'ContactPoint',
           contactType: 'customer support',
-          email: SUPPORT_EMAIL,
+          url: `${SITE_URL}/contact-us`,
           areaServed: 'PK',
           availableLanguage: ['English', 'Urdu'],
         },
@@ -604,7 +603,7 @@ export default function HomePage() {
             <Link href="/contact-us" className="text-accent hover:underline">
               Contact Us
             </Link>{' '}
-            or email {SUPPORT_EMAIL}
+            or use the in-app Message Center.
           </p>
         </div>
       </section>

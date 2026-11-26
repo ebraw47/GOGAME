@@ -5,7 +5,6 @@ import { useForm } from 'react-hook-form';
 
 type FormData = {
   name: string;
-  email: string;
   subject: string;
   message: string;
 };
@@ -58,30 +57,6 @@ export default function ContactForm() {
           />
           {errors.name && (
             <p className="mt-1 text-sm text-red-500">{errors.name.message}</p>
-          )}
-        </div>
-        
-        <div>
-          <label htmlFor="email" className="block text-sm font-medium text-gray-300 mb-1">
-            Email Address
-          </label>
-          <input
-            id="email"
-            type="email"
-            className={`w-full px-4 py-2 bg-primary-light border ${
-              errors.email ? 'border-red-500' : 'border-gray-700'
-            } rounded-md text-white focus:outline-none focus:ring-2 focus:ring-accent`}
-            placeholder="john@example.com"
-            {...register('email', {
-              required: 'Email is required',
-              pattern: {
-                value: /^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i,
-                message: 'Invalid email address',
-              },
-            })}
-          />
-          {errors.email && (
-            <p className="mt-1 text-sm text-red-500">{errors.email.message}</p>
           )}
         </div>
         

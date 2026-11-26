@@ -5,7 +5,7 @@ import BlogPostSchema from '@/components/BlogPostSchema';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import DownloadButton from '@/components/DownloadButton';
 import HowToSchema from '@/components/HowToSchema';
-import { BRAND_NAME, SITE_URL, SUPPORT_EMAIL } from '@/lib/constants';
+import { BRAND_NAME, SITE_URL } from '@/lib/constants';
 
 const SLUG = 'gogame-deposit-jazzcash-easypaisa-guide';
 const PAGE_URL = `${SITE_URL}/blog/${SLUG}`;
@@ -266,7 +266,7 @@ export default function Page() {
           <li>Wait 15&ndash;30 minutes, then refresh the app and check the Message Center.</li>
           <li>
             Contact support with your <strong>registered number, TID, amount, time and a screenshot</strong>. Use
-            the in-app Message Center or email <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>.
+            the in-app Message Center or our <Link href="/contact-us">Contact Us</Link> page.
           </li>
         </ol>
         <Callout title="Deposit safety: avoid these traps" tone="warning">
