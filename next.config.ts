@@ -73,6 +73,8 @@ const nextConfig: NextConfig = {
         source: "/.well-known/:path*",
         destination: "/.well-known/:path*",
       },
+      // SEO / crawler aliases (index.xml is served from public/index.xml)
+      { source: "/sitemap_index.xml", destination: "/sitemap-index.xml" },
     ];
   },
 

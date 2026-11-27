@@ -65,6 +65,7 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
+Sitemap: https://gogame-pk.pk/index.xml
 Sitemap: https://gogame-pk.pk/sitemap-index.xml
 Sitemap: https://gogame-pk.pk/sitemap.xml
 Sitemap: https://gogame-pk.pk/image-sitemap.xml
